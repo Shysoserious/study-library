@@ -1634,6 +1634,61 @@ window.MathJax = {
         <a class="lv1" href="#lec22-p8">📖 词汇表</a>
       </div>
     </div>
+          <div class="lecture-group">
+      <button class="lecture-toggle" type="button">
+        <span class="lt-title">第23课 · Heaps I · 优先队列与二叉堆</span>
+        <span class="lt-arrow">▾</span>
+      </button>
+      <div class="lecture-body">
+        <a href="#lec23-overview">📖 本讲导览</a>
+        <div class="divider"></div>
+        <a class="lv1" href="#lec23-p1">Part 1 · 优先队列 ADT 与 C++ 用法</a>
+        <a class="lv2" href="#lec23-p1-1">1.1 优先队列 ADT</a>
+        <a class="lv2" href="#lec23-p1-2">1.2 用优先队列排序</a>
+        <a class="lv2" href="#lec23-p1-3">1.3 std::priority_queue 三个模板参数</a>
+        <a class="lv2" href="#lec23-p1-4">1.4 最大堆与最小堆</a>
+        <a class="lv2" href="#lec23-p1-5">1.5 比较器的语义</a>
+        <a class="lv1" href="#lec23-p2">Part 2 · 自定义比较：结构体、函数对象与函数指针</a>
+        <a class="lv2" href="#lec23-p2-1">2.1 记录排序与 operator&lt;</a>
+        <a class="lv2" href="#lec23-p2-2">2.2 独立比较器</a>
+        <a class="lv2" href="#lec23-p2-3">2.3 函数指针作比较器</a>
+        <a class="lv2" href="#lec23-p2-4">2.4 ≥ 的陷阱：严格弱序</a>
+        <a class="lv1" href="#lec23-p3">Part 3 · 四道堆题实战</a>
+        <a class="lv2" href="#lec23-p3-1">3.1 Last Stone Weight</a>
+        <a class="lv2" href="#lec23-p3-2">3.2 Kth Largest in a Stream</a>
+        <a class="lv2" href="#lec23-p3-3">3.3 K Weakest Rows in a Matrix</a>
+        <a class="lv2" href="#lec23-p3-4">3.4 Merge k Sorted Lists</a>
+        <a class="lv2" href="#lec23-p3-5">3.5 优先队列 API 速查</a>
+        <a class="lv1" href="#lec23-p4">Part 4 · 从优先队列到二叉堆</a>
+        <a class="lv2" href="#lec23-p4-1">4.1 平衡 BST 也能当优先队列</a>
+        <a class="lv2" href="#lec23-p4-2">4.2 堆到底需要多少序</a>
+        <a class="lv2" href="#lec23-p4-3">4.3 二叉堆的诞生与定义</a>
+        <a class="lv1" href="#lec23-p5">Part 5 · 用数组表示完全二叉树</a>
+        <a class="lv2" href="#lec23-p5-1">5.1 1-索引数组</a>
+        <a class="lv2" href="#lec23-p5-2">5.2 父子下标与叶子边界</a>
+        <a class="lv2" href="#lec23-p5-3">5.3 C++ 中的布局</a>
+        <a class="lv1" href="#lec23-p6">Part 6 · 插入与上浮</a>
+        <a class="lv2" href="#lec23-p6-1">6.1 追加 + sift up</a>
+        <a class="lv2" href="#lec23-p6-2">6.2 为什么上浮正确</a>
+        <a class="lv1" href="#lec23-p7">Part 7 · 删除与下沉</a>
+        <a class="lv2" href="#lec23-p7-1">7.1 换根 + sift down</a>
+        <a class="lv2" href="#lec23-p7-2">7.2 为什么抬较小的孩子</a>
+        <a class="lv2" href="#lec23-p7-3">7.3 为什么下沉正确</a>
+        <a class="lv2" href="#lec23-p7-4">7.4 高度为什么是对数</a>
+        <a class="lv2" href="#lec23-p7-5">7.5 复杂度与任意删键</a>
+        <a class="lv1" href="#lec23-p8">Part 8 · 自底向上建堆 Θ(n)</a>
+        <a class="lv2" href="#lec23-p8-1">8.1 重复插入为什么慢</a>
+        <a class="lv2" href="#lec23-p8-2">8.2 自底向上算法</a>
+        <a class="lv2" href="#lec23-p8-3">8.3 正确性</a>
+        <a class="lv2" href="#lec23-p8-4">8.4 数下沉步数</a>
+        <a class="lv2" href="#lec23-p8-5">8.5 为什么是 Θ(n)</a>
+        <a class="lv1" href="#lec23-p9">Part 9 · 堆排序与总结</a>
+        <a class="lv2" href="#lec23-p9-1">9.1 原地堆排序</a>
+        <a class="lv2" href="#lec23-p9-2">9.2 代价与不稳定性</a>
+        <a class="lv2" href="#lec23-p9-3">9.3 总结与下一步</a>
+        <a class="lv2" href="#lec23-p9-4">📖 词汇表</a>
+      </div>
+    </div>
       </nav>
 </aside>
 
@@ -1642,7 +1697,7 @@ window.MathJax = {
 <div class="content-inner">
 
 <h1 class="title">数据结构 · 复习笔记</h1>
-<p class="course-meta">CSC 3200 Data Structures and Advanced Programming · 教师 Jingbang Chen · 中英对照 · 已覆盖 Lecture 1–13、15–22</p>
+<p class="course-meta">CSC 3200 Data Structures and Advanced Programming · 教师 Jingbang Chen · 中英对照 · 已覆盖 Lecture 1–13、15–23</p>
 
 <!-- ============ 第1课 ============ -->
 <div class="lecture" id="lec1">
@@ -14515,6 +14570,786 @@ long long addEdge(int a, int b) {
     <li><b>cross inversion</b> — 跨区逆序对：一个键来自左半、一个来自右半的逆序对</li>
   </ul>
 </div>
+</section>
+<!-- ============ 第23课 ============ -->
+<div class="lecture-banner">第23课 · Heaps I <span class="zh">（堆（一）：优先队列 ADT · std::priority_queue 与比较器 · 四道堆题 · 二叉堆 · sift up / sift down · Θ(n) 建堆 · 堆排序）</span></div>
+
+<section id="lec23-overview">
+  <div class="toc">
+    <div class="toc-title">本讲导览</div>
+    <ol>
+      <li>优先队列 ADT：insert / top / pop，以及用优先队列排序</li>
+      <li><code>std::priority_queue</code> 的三个模板参数，比较器语义，最大堆与最小堆</li>
+      <li>自定义比较：<code>operator&lt;</code>、函数对象、函数指针，以及 <code>&gt;=</code> 破坏严格弱序的坑</li>
+      <li>四道题：Last Stone Weight / Kth Largest / K Weakest Rows / Merge k Sorted Lists</li>
+      <li>从优先队列到二叉堆：为什么「完全二叉树 + 堆序」比 BST 更省</li>
+      <li>1-索引数组表示与父子下标公式 \(\lfloor i/2\rfloor, 2i, 2i+1\)</li>
+      <li>插入 = 追加 + 上浮；删除 = 换根 + 下沉；为什么选较小的孩子</li>
+      <li>自底向上建堆为什么是 Θ(n) 而不是 Θ(n log n)</li>
+      <li>原地堆排序、不稳定性，以及「合并两个堆」的下一步</li>
+    </ol>
+  </div>
+  <div class="warn box">
+    <div class="box-title">本讲主线</div>
+    <p>到这里我们已经见过一堆「有序结构」：BST、AVL、红黑树、Treap、splay。它们的共同点是<b>维护了完整的键序</b>——能查任意键、能范围查询。但很多场景其实只想要一句话：<b>「给我当前最重要的那个」</b>。只需要这个能力的话，就不必付出完整键序的代价。这一讲从<b>优先队列 ADT</b> 讲起（<code>std::priority_queue</code> 怎么用、比较器怎么写错），再退一步问「到底需要多少序」，由此得到<b>二叉堆</b>：<b>完全二叉树 + 父 ≤ 子</b>。它只有两条修复路径（上浮、下沉），高度是 \(\lfloor\log_2 n\rfloor\)，用一个数组就能存下、不需要任何指针。最后会证明一个漂亮的反直觉结论：<b>把 n 个数整理成堆只要 Θ(n)，不是 Θ(n log n)</b>——因为大部分节点都在底层、能下沉的层数很少。这一讲是「堆」系列的上半场，下半场会问：能不能比 Θ(n) 更快地把两个堆合并成一个？</p>
+  </div>
+</section>
+
+<section id="lec23-p1">
+  <h2>Part 1 · 优先队列 ADT 与 C++ 用法 <span class="en">Priority Queue ADT and C++ Usage</span></h2>
+
+  <h3 id="lec23-p1-1">1.1 优先队列 ADT <span class="en">The Priority Queue ADT</span></h3>
+  <p>先看一个和 Treap 呼应的场面：Treap 里每条根到叶的路径上优先级只增不减，所以根上那个 12 就是全树最小优先级。这个「<b>根上是极值</b>」的性质，正是本讲要放大的东西。</p>
+  <p>三个任务在排队，数字越小越紧急。如果用<b>先进先出队列（FIFO queue）</b>，那 B·1 必须等 A·3 做完；但 A 比 B 更不紧急。换成<b>优先队列（priority queue）</b>，每次从<b>当前所有等待者</b>里挑最紧急的那个。关键差别：中途可能来一个新任务 D·0，它一进来就可能被立刻选中——<b>FIFO 完全无法处理「插队」，优先队列天生就能</b>。</p>
+  <div class="def box">
+    <div class="box-title">优先队列 ADT</div>
+    <p>它存一批元素，支持<b>反复取出优先级最高的那个</b>。三个操作：</p>
+    <table class="truth">
+      <tr><th>操作</th><th>做什么</th></tr>
+      <tr><td>insert 插入</td><td>加入一个新的候选</td></tr>
+      <tr><td>top 读顶</td><td>查看优先级最高的那个（不删除）</td></tr>
+      <tr><td>pop 删顶</td><td>把它删掉，露出下一个</td></tr>
+    </table>
+    <p>注意 ADT 层面<b>没有定义「优先级」怎么比</b>——这留给调用方通过比较器（comparator）指定。同一个容器，换个比较器就是最大堆或最小堆。</p>
+  </div>
+
+  <h3 id="lec23-p1-2">1.2 用优先队列排序 <span class="en">Sorting with a Priority Queue</span></h3>
+  <p>输入 7 2 9 4 1 6。全部 insert 进一个<b>最小优先队列</b>，然后反复 pop 并输出：1 2 4 6 7 9——升序。</p>
+  <div class="ex box">
+    <div class="box-title">这就是「加速版的选择排序」</div>
+    <p>选择排序每轮扫一遍剩余元素找最小的，代价 \(\Theta(n^2)\)；优先队列把「找最小」这一步的代价从 \(\Theta(n)\) 降到 \(\Theta(\log n)\)（或者是建堆后的 \(O(1)\) 读顶 + \(O(\log n)\) 删顶）。n 次插入 + n 次弹出，总共 \(O(n\log n)\)。下一次课会看到，这也正是堆排序的雏形。</p>
+  </div>
+
+  <h3 id="lec23-p1-3">1.3 std::priority_queue 的三个模板参数 <span class="en">The Three Template Arguments</span></h3>
+<pre><code>#include &lt;iostream&gt;
+#include &lt;queue&gt;
+
+int main() {
+    std::priority_queue&lt;int&gt; Q;
+    Q.push(7);
+    Q.push(2);
+    Q.push(4);
+    std::cout &lt;&lt; Q.top() &lt;&lt; '\n';
+    Q.pop();
+    std::cout &lt;&lt; Q.top() &lt;&lt; '\n';
+}</code></pre>
+  <p>输出是 <b>7，然后 4</b>——不是 2！<b><code>std::priority_queue&lt;int&gt;</code> 默认是最大堆</b>，这是每个 C++ 新手都会踩的坑：以为「优先队列」默认给你最小的，实际上默认给你最大的。</p>
+  <div class="def box">
+    <div class="box-title">完整形式</div>
+    <p class="formula">\(\texttt{std::priority_queue&lt;T,\ Container,\ Compare&gt;}\)</p>
+    <table class="truth">
+      <tr><th>参数</th><th>含义</th><th>整数队列里是什么</th></tr>
+      <tr><td>T</td><td>存什么类型</td><td><code>int</code></td></tr>
+      <tr><td>Container</td><td>底层用什么容器装</td><td><code>std::vector&lt;int&gt;</code></td></tr>
+      <tr><td>Compare</td><td>怎么比优先级</td><td><code>std::less&lt;int&gt;</code></td></tr>
+    </table>
+    <p><code>std::priority_queue&lt;int&gt;</code> 就是<b>把后两个参数都取了默认值</b>：容器默认 <code>std::vector&lt;T&gt;</code>，比较器默认 <code>std::less&lt;T&gt;</code>。这也解释了为什么下一部分「二叉堆用数组存」不是巧合——标准库本来就是这么实现的。</p>
+  </div>
+
+  <h3 id="lec23-p1-4">1.4 最大堆与最小堆 <span class="en">Max and Min Priority Queues</span></h3>
+<pre><code>#include &lt;functional&gt;
+#include &lt;queue&gt;
+#include &lt;vector&gt;
+
+std::priority_queue&lt;int&gt; default_max;
+std::priority_queue&lt;int, std::vector&lt;int&gt;, std::less&lt;int&gt;&gt;    max_queue;
+std::priority_queue&lt;int, std::vector&lt;int&gt;, std::greater&lt;int&gt;&gt; min_queue;</code></pre>
+  <p>三个声明里，第一个和第二个<b>完全等价</b>，第三个把 <code>less</code> 换成 <code>greater</code> 就成了最小堆。</p>
+  <table class="truth">
+    <tr><th>声明</th><th>top() 是谁</th><th>依次插入 7, 2, 7, 4 后 top()</th></tr>
+    <tr><td><code>priority_queue&lt;int&gt;</code>（<code>less</code>）</td><td>最大的</td><td><b>7</b></td></tr>
+    <tr><td><code>priority_queue&lt;int, vector&lt;int&gt;, greater&lt;int&gt;&gt;</code></td><td>最小的</td><td><b>2</b></td></tr>
+  </table>
+  <p>顺带注意 <b>7 被插了两次</b>：优先队列<b>不去重</b>，它只是容器加排序规则，重复元素各占一个位置。</p>
+
+  <h3 id="lec23-p1-5">1.5 比较器的语义 <span class="en">What the Comparator Actually Means</span></h3>
+  <div class="thm box">
+    <div class="box-title">唯一的规则</div>
+    <p class="formula">若 \(\mathrm{comp}(a,b)\) 为真，则 \(b\) 的优先级<b>高于</b> \(a\)（也就是 \(a\) 应该排在 \(b\) 后面）。</p>
+    <table class="truth">
+      <tr><th>比较器</th><th>一个为真的比较</th><th>谁优先级更高</th></tr>
+      <tr><td><code>std::less&lt;int&gt;</code></td><td><code>2 &lt; 7</code> 为真</td><td><b>7</b>（大的优先）</td></tr>
+      <tr><td><code>std::greater&lt;int&gt;</code></td><td><code>7 &gt; 2</code> 为真</td><td><b>2</b>（小的优先）</td></tr>
+    </table>
+    <p>如果两个元素在<b>两个方向上</b>比较都为假，就说它们<b>优先级等价（equivalent priority）</b>——注意是「等价」不是「相等」，队列不要求它们真的一样，只要求分不出高下。</p>
+  </div>
+  <div class="warn box">
+    <div class="box-title">这个「反着说」的语义是后面所有坑的根源</div>
+    <p>直觉上我们想说「comp(a,b) 为真表示 a 在前面」，但标准库的定义正好相反：<b>comp(a,b) 表示 a 在 b 后面</b>。所以「我想要最大的在前」对应的是 <code>less</code>（小的排后面），不是 <code>greater</code>。写自定义比较器时脑子里一定要翻一次这个弯。</p>
+  </div>
+</section>
+
+<section id="lec23-p2">
+  <h2>Part 2 · 自定义比较：结构体、函数对象与函数指针 <span class="en">Custom Comparators</span></h2>
+
+  <h3 id="lec23-p2-1">2.1 记录排序与 operator&lt; <span class="en">Ordering Records with operator&lt;</span></h3>
+  <p>每条记录有一个<b>士兵数（soldiers）</b>和一个<b>下标（index）</b>。规则：士兵越少优先级越高；士兵数相同时，下标小的优先。</p>
+  <table class="truth">
+    <tr><th>记录</th><th>soldiers</th><th>index</th></tr>
+    <tr><td>A</td><td>2</td><td>3</td></tr>
+    <tr><td>B</td><td>2</td><td>0</td></tr>
+    <tr><td>C</td><td>1</td><td>2</td></tr>
+  </table>
+  <p>出队顺序是 <b>C，然后 B，最后 A</b>：C 士兵最少（1）毫无疑问第一；A 和 B 都是 2，比下标，B 的 0 更小所以 B 先。</p>
+<pre><code>struct Row {
+    int soldiers;
+    int index;
+
+    bool operator&lt;(const Row&amp; other) const {
+        if (soldiers != other.soldiers) {
+            return soldiers &gt; other.soldiers;   // 注意是 &gt; 不是 &lt;
+        }
+        return index &gt; other.index;
+    }
+};
+
+std::priority_queue&lt;Row&gt; rows;</code></pre>
+  <div class="ex box">
+    <div class="box-title">为什么 <code>operator&lt;</code> 里写的是 <code>&gt;</code></div>
+    <p>默认比较器是 <code>std::less&lt;Row&gt;</code>，它只做一件事：<b>调用 <code>a &lt; b</code></b>。而第 1.5 节说了，「<code>a &lt; b</code> 为真」意味着 <b>b 比 a 优先</b>。所以想让「士兵少的优先」，就要写成：<b>当 a 的士兵多于 b 时，a 该排后面 → 返回 true</b>。也就是 <code>soldiers &gt; other.soldiers</code>。</p>
+    <p>口诀：<b><code>operator&lt;</code> 返回 true ⟺ 「我比你弱，我该排在你后面」</b>。这个函数的名字叫「小于」，但语义是「劣于」。</p>
+  </div>
+
+  <h3 id="lec23-p2-2">2.2 独立比较器 <span class="en">A Separate Comparator Functor</span></h3>
+  <p>如果不方便改 <code>Row</code>（比如它是别人写的、或者同一个结构体要用两种排序），就单独写一个<b>函数对象（functor，函数对象）</b>：</p>
+<pre><code>struct Row {
+    int soldiers;
+    int index;
+};
+
+struct WeakerFirst {
+    bool operator()(const Row&amp; a, const Row&amp; b) const {
+        if (a.soldiers != b.soldiers) {
+            return a.soldiers &gt; b.soldiers;
+        }
+        return a.index &gt; b.index;
+    }
+};
+
+std::priority_queue&lt;Row, std::vector&lt;Row&gt;, WeakerFirst&gt; rows;</code></pre>
+  <p><code>WeakerFirst</code> 只是<b>一个带 <code>operator()</code> 的空结构体</b>，队列构造时会默认构造一个它的实例来比较。逻辑和 2.1 完全一样，只是搬到了外面。</p>
+
+  <h3 id="lec23-p2-3">2.3 函数指针作比较器 <span class="en">A Function Pointer as Comparator</span></h3>
+<pre><code>struct Row {
+    int soldiers;
+    int index;
+};
+
+bool cmp(const Row&amp; a, const Row&amp; b) {
+    if (a.soldiers != b.soldiers) {
+        return a.soldiers &gt; b.soldiers;
+    }
+    return a.index &gt; b.index;
+}
+
+std::priority_queue&lt;Row, std::vector&lt;Row&gt;, decltype(&amp;cmp)&gt; Q(cmp);</code></pre>
+  <div class="def box">
+    <div class="box-title">两处必须写对</div>
+    <ul>
+      <li><b>类型</b>：<code>decltype(&amp;cmp)</code> 得到的是「指向 <code>cmp</code> 的函数指针类型」。不能直接写 <code>decltype(cmp)</code>——那是<b>函数类型</b>，不能作为模板参数实例化容器。</li>
+      <li><b>构造</b>：函数指针<b>没有默认构造</b>，所以必须在构造函数里传进去：<code>Q(cmp)</code>。而 2.2 的 functor 是空结构体，有默认构造，所以不用传。</li>
+    </ul>
+  </div>
+
+  <h3 id="lec23-p2-4">2.4 ≥ 的陷阱：严格弱序 <span class="en">The Trap of &gt;= and Strict Weak Ordering</span></h3>
+  <p>一个很自然的错误：既然要「士兵少的优先」，那士兵相等时也无所谓，写 <code>a.soldiers &gt;= b.soldiers</code> 吧？拿 A{2,3} 和 B{2,0} 试一下：</p>
+  <table class="truth">
+    <tr><th>调用</th><th>结果</th><th>要求的优先关系</th></tr>
+    <tr><td><code>cmp(A, B)</code></td><td><code>2 &gt;= 2</code> 为真</td><td>B 在 A 前</td></tr>
+    <tr><td><code>cmp(B, A)</code></td><td><code>2 &gt;= 2</code> 为真</td><td>A 在 B 前</td></tr>
+  </table>
+  <p>两个方向都为真 = 系统认为「B 在 A 前」同时「A 在 B 前」，<b>自相矛盾</b>。更糟的是 <code>cmp(A, A)</code> 也为真，意味着 A 必须排在自己前面。</p>
+  <div class="warn box">
+    <div class="box-title">严格弱序（strict weak ordering）</div>
+    <p>标准库容器和 <code>std::sort</code> 都要求比较器满足严格弱序，最基本的两条：</p>
+    <ul>
+      <li><b>非自反</b>：<code>comp(a, a)</code> 必须为假。</li>
+      <li><b>非对称</b>：<code>comp(a, b)</code> 与 <code>comp(b, a)</code> 不能同时为真。</li>
+    </ul>
+    <p>一旦违反，行为是<b>未定义（undefined behavior）</b>——不是「排序结果怪怪的」那么简单，是容器内部结构可能被破坏、甚至越界。所以比较里永远用严格不等号 <code>&lt;</code> / <code>&gt;</code>，不用 <code>&lt;=</code> / <code>&gt;=</code>。真需要按第二个字段打破平局，就像 2.1 那样显式写出来。</p>
+  </div>
+</section>
+
+<section id="lec23-p3">
+  <h2>Part 3 · 四道堆题实战 <span class="en">Four Heap Problems</span></h2>
+
+  <h3 id="lec23-p3-1">3.1 Last Stone Weight（LeetCode 1046） <span class="en">Last Stone Weight</span></h3>
+  <div class="def box">
+    <div class="box-title">题意</div>
+    <p>每轮取出<b>最重的两块</b>石头。若重量不等，把一块重量为<b>差值</b>的石头放回去；若相等，两块都消失。返回最后剩下的重量；全没了返回 0。</p>
+    <p>例 1：<code>[9, 6, 5, 3]</code> → <code>1</code>；例 2：<code>[6, 6]</code> → <code>0</code>。</p>
+  </div>
+  <p>关键观察：<b>一轮的结果会改变下一轮参与竞争的那批石头</b>。原始是 9 6 5 3，拿掉 9 和 6 剩 5 3，再插回差值 3 就变成 5 3 3——新石头可能比原来的某些石头还重，所以<b>不能只排一次序</b>。</p>
+  <div class="ex box">
+    <div class="box-title">用一个大顶堆，读两次、中间弹一次</div>
+    <p>每次循环：<code>top</code> 取最重 a → <code>pop</code> → <code>top</code> 取次重 b → <code>pop</code>；若 a ≠ b 就把 a−b 推回去。为什么不能连读两次 top 再一起 pop？因为<b>第二次 top 必须在第一次 pop 之后</b>才能看到新的堆顶。</p>
+  </div>
+<pre><code>#include &lt;queue&gt;
+#include &lt;vector&gt;
+using namespace std;
+
+class Solution {
+public:
+    int lastStoneWeight(vector&lt;int&gt;&amp; stones) {
+        priority_queue&lt;int&gt; pq;
+        for (int weight : stones) pq.push(weight);
+        while (pq.size() &gt;= 2) {
+            int a = pq.top(); pq.pop();
+            int b = pq.top(); pq.pop();
+            if (a != b) pq.push(a - b);
+        }
+        return pq.empty() ? 0 : pq.top();
+    }
+};</code></pre>
+  <p>n 块石头最多打 n−1 轮，每轮两次 pop + 至多一次 push，都是 \(O(\log n)\)，总计 \(O(n\log n)\)。堆里最多 n 个数，空间 \(O(n)\)。注意返回时的三元判断：全打完时堆是空的，返回 0。</p>
+
+  <h3 id="lec23-p3-2">3.2 Kth Largest Element in a Stream（LeetCode 703） <span class="en">Kth Largest in a Stream</span></h3>
+  <div class="def box">
+    <div class="box-title">题意</div>
+    <p>给定初始分数和整数 k。之后每来一个新分数，报告「到目前为止所有分数里第 k 大」。<b>重复的分数各占一个名次</b>（不去重）。</p>
+    <p>例 1：k=3，初始 [8,4,2]，依次加 1、6、4、10 → 报告 2、4、4、6。</p>
+    <p>例 2：k=1，初始 [2]，依次加 5、3 → 报告 5、5。</p>
+  </div>
+  <div class="thm box">
+    <div class="box-title">核心洞察：第 k 大 = 「最大的 k 个里面最小的那个」</div>
+    <p>例如当前最大的三个是 8、6、4，那么第 3 大就是 4——也就是这<b>三个数的最小值</b>。而「一堆数里取最小值」正是<b>最小堆</b>的主场。所以维护一个<b>大小为 k 的最小堆</b>，<b>堆顶就是答案</b>。</p>
+    <p>新值来了怎么办？只有当 <b>新值 &gt; 堆顶</b>时，它才有资格挤进前 k——此时弹掉堆顶、推入新值。否则直接丢弃（它连当前第 k 大都不如，更进不了前 k）。</p>
+  </div>
+<pre><code>#include &lt;cstddef&gt;
+#include &lt;functional&gt;
+#include &lt;queue&gt;
+#include &lt;vector&gt;
+using namespace std;
+
+class KthLargest {
+    size_t limit;
+    priority_queue&lt;int, vector&lt;int&gt;, greater&lt;int&gt;&gt; pq;
+
+    void insert(int value) {
+        if (pq.size() &lt; limit) {
+            pq.push(value);
+        } else if (value &gt; pq.top()) {
+            pq.pop();
+            pq.push(value);
+        }
+    }
+
+public:
+    KthLargest(int k, vector&lt;int&gt;&amp; nums)
+        : limit(k) {
+        for (int value : nums) {
+            insert(value);
+        }
+    }
+
+    int add(int value) {
+        insert(value);
+        return pq.top();
+    }
+};</code></pre>
+  <div class="ex box">
+    <div class="box-title">走查例 1 的最后一步</div>
+    <p>k=3，处理完 8,4,2,1,6,4 后，堆里保留的三个最大是 <b>4、6、8</b>（最小堆，堆顶 4）。新值 10 来了：<code>10 &gt; 4</code> 成立 → 弹出 4、推入 10 → 堆变成 {6, 8, 10}，<b>堆顶变成 6</b>，这就是新的第 3 大。</p>
+    <p>同时注意 <code>insert</code> 的第一个分支 <code>pq.size() &lt; limit</code>：初始元素可能不足 k 个，这时不比较、直接塞。</p>
+  </div>
+  <p>每次 <code>add</code> 最多一次 push 一次 pop，堆大小不超过 k+1，所以 \(O(\log(k+1))\) 最坏；空间 \(O(k)\)。<b>注意这个界与「总共有多少分数」无关</b>——流再长，只花 k 的空间。</p>
+
+  <h3 id="lec23-p3-3">3.3 The K Weakest Rows in a Matrix（LeetCode 1337） <span class="en">K Weakest Rows</span></h3>
+  <div class="def box">
+    <div class="box-title">题意</div>
+    <p><code>1</code> 表示士兵。按「最弱到最强」返回前 k 行的<b>下标</b>。士兵少的更弱；士兵数相同时<b>下标小的更弱</b>。</p>
+    <p>例：行 <code>1100, 0000, 1100, 1110, 1000</code>，k=4 → 输出 <code>[1, 4, 0, 2]</code>。</p>
+  </div>
+  <p>把每行数一遍 1 的个数，得到 (士兵数, 行号)：row0=(2,0)、row1=(0,1)、row2=(2,2)、row3=(3,3)、row4=(1,4)。按「士兵少优先、平局比行号」排出：</p>
+  <table class="truth">
+    <tr><th>名次</th><th>记录</th><th>理由</th></tr>
+    <tr><td>1</td><td>row1（0 个士兵）</td><td>唯一 0 士兵</td></tr>
+    <tr><td>2</td><td>row4（1 个士兵）</td><td>唯一 1 士兵</td></tr>
+    <tr><td>3</td><td>row0（2 个士兵，行号 0）</td><td>与 row2 并列，行号更小</td></tr>
+    <tr><td>4</td><td>row2（2 个士兵，行号 2）</td><td>并列中行号大</td></tr>
+  </table>
+  <p>取前 4 个下标 → <code>[1, 4, 0, 2]</code>，与题面一致。这就是 Part 2 那个 <code>Row</code> 结构体的用武之地：</p>
+<pre><code>#include &lt;queue&gt;
+#include &lt;vector&gt;
+using namespace std;
+
+struct Row {
+    int soldiers;
+    int index;
+
+    bool operator&lt;(const Row&amp; other) const {
+        if (soldiers != other.soldiers) {
+            return soldiers &gt; other.soldiers;   // 士兵多的排后面
+        }
+        return index &gt; other.index;             // 行号大的排后面
+    }
+};
+
+class Solution {
+public:
+    vector&lt;int&gt; kWeakestRows(vector&lt;vector&lt;int&gt;&gt;&amp; mat, int k) {
+        priority_queue&lt;Row&gt; rows;
+        int i = 0;
+        for (const auto&amp; row : mat) {
+            int count = 0;
+            for (int cell : row) {
+                count += cell;
+            }
+            rows.push({count, i++});
+        }
+        vector&lt;int&gt; result;
+        while (k &gt; 0) {
+            result.push_back(rows.top().index);
+            rows.pop();
+            --k;
+        }
+        return result;
+    }
+};</code></pre>
+  <p>复杂度分两块：数 1 要扫整个矩阵 \(O(rc)\)；r 次 push 与 k 次 pop 是 \(O((r+k)\log(r+1))\)。<b>注意 <code>count += cell</code> 的妙处</b>——元素是 0 或 1，求和就等于数 1 的个数，不用写 <code>if</code>。</p>
+
+  <h3 id="lec23-p3-4">3.4 Merge k Sorted Lists（LeetCode 23） <span class="en">Merging k Sorted Streams</span></h3>
+  <div class="def box">
+    <div class="box-title">题意</div>
+    <p>每条输入流是<b>非降序</b>序列。合成一条非降序序列，<b>重复元素保留</b>。</p>
+    <p>例：A = 1, 6　B = 2, 4, 9　C = 3, 7 → 输出 1 2 3 4 6 7 9。</p>
+  </div>
+  <p>方法：<b>每条非空流只保留一个候选（当前头元素）放进最小堆；弹出一个后，从它所属的那条流补下一个</b>。堆里永远只有 k 个元素，堆顶就是「所有流当前头里最小的那个」。</p>
+  <p>走查：候选 {1·A, 2·B, 3·C} → 弹 1，A 补 6 → 弹 2，B 补 4 → 弹 3，C 补 7 → 弹 4，B 补 9 → 弹 6（A 空）→ 弹 7（C 空）→ 弹 9（B 空）。输出 1 2 3 4 6 7 9。</p>
+  <p>若总共输出 N 个值、共 k 条流：堆操作 \(O(N\log(k+1))\)，空间 \(O(k)\)。<b>和 Kth Largest 一样，空间只与 k 有关，与 N 无关</b>——这正是「流式处理」的关键。同样的技巧可以直接套在「合并多份有序的文档编号」上。</p>
+
+  <h3 id="lec23-p3-5">3.5 优先队列 API 速查 <span class="en">Priority Queue API</span></h3>
+  <table class="truth">
+    <tr><th>C++ 操作</th><th>行为</th></tr>
+    <tr><td><code>q.push(x)</code></td><td>插入一个值</td></tr>
+    <tr><td><code>q.emplace(args...)</code></td><td>用给定参数<b>原地构造</b>一个元素再插入（省一次拷贝）</td></tr>
+    <tr><td><code>q.top()</code></td><td>读优先级最高的元素（<b>不移除</b>）</td></tr>
+    <tr><td><code>q.pop()</code></td><td>移除顶部元素，<b>返回类型是 void</b></td></tr>
+    <tr><td><code>q.empty()</code></td><td>是否为空</td></tr>
+    <tr><td><code>q.size()</code></td><td>当前元素个数</td></tr>
+  </table>
+  <div class="warn box">
+    <div class="box-title">两个必须记住的坑</div>
+    <ul>
+      <li><b><code>pop()</code> 不返回值</b>。想「取出并删除」必须写两行：<code>int next = q.top(); q.pop();</code>。这和 <code>std::stack</code> / <code>std::queue</code> 一致。</li>
+      <li><b>空队列上调用 <code>top()</code> 或 <code>pop()</code> 是未定义行为</b>。所以标准写法是先判空：<code>if (!q.empty()) { ... }</code>。</li>
+    </ul>
+  </div>
+</section>
+
+<section id="lec23-p4">
+  <h2>Part 4 · 从优先队列到二叉堆 <span class="en">From Priority Queue to Binary Heap</span></h2>
+
+  <h3 id="lec23-p4-1">4.1 平衡 BST 也能当优先队列 <span class="en">A Balanced BST Works — But Costs More</span></h3>
+  <p>先问一个老实的工程问题：既然有 AVL 和红黑树，为什么还要专门发明一个堆？不用发明，直接用就行：</p>
+  <table class="truth">
+    <tr><th>最小堆操作</th><th>用平衡 BST 怎么做</th></tr>
+    <tr><td><code>insert(x)</code></td><td>插入 x</td></tr>
+    <tr><td><code>top()</code></td><td>一路向左走到最左结点</td></tr>
+    <tr><td><code>pop()</code></td><td>找到最小值并删除</td></tr>
+  </table>
+  <p>有高度保证 \(O(\log n)\)，三个操作都是最坏 \(O(\log n)\)。<code>std::set</code> 甚至可以直接拿来用（课件用 <code>std::pair&lt;int,int&gt;</code> 存的作业队列）：</p>
+<pre><code>#include &lt;iostream&gt;
+#include &lt;set&gt;
+#include &lt;utility&gt;
+
+int main() {
+    std::set&lt;std::pair&lt;int, int&gt;&gt; jobs;
+    jobs.insert({5, 12});
+    jobs.insert({2, 11});
+    jobs.insert({2, 10});
+    while (!jobs.empty()) {
+        auto job = *jobs.begin();
+        jobs.erase(jobs.begin());
+        std::cout &lt;&lt; job.first &lt;&lt; ' ' &lt;&lt; job.second &lt;&lt; '\n';
+    }
+}</code></pre>
+  <p>输出顺序 <b>(2,10) → (2,11) → (5,12)</b>。<b>为什么 pair 的第二项是 ID</b>？因为 <code>set</code> <b>去重</b>：两个优先级都是 2 的作业，如果只存 <code>int</code> 就只剩一个了。给每个作业一个不同的 ID，pair 就互不相同，可以共存；而排序时第一项优先，所以出队顺序仍然按优先级。</p>
+  <div class="warn box">
+    <div class="box-title">但这是浪费</div>
+    <p>BST 维护的是<b>完整的键序</b>：能查任意键、能范围查询、能求前驱后继。而优先队列只需要知道「<b>谁是下一个</b>」——<b>三个操作都只需要比这少得多的信息</b>。用一个能查任意的结构去做「只取最大值」，等于买了全套工具箱只用来拧一颗螺丝。</p>
+  </div>
+
+  <h3 id="lec23-p4-2">4.2 堆到底需要多少序 <span class="en">How Much Order Does a Heap Need?</span></h3>
+  <p>把两棵树的约束并排看：</p>
+  <table class="truth">
+    <tr><th>二叉搜索树</th><th>最小堆序</th></tr>
+    <tr><td>左子树 &lt; 结点 &lt; 右子树</td><td>父 ≤ 每个孩子</td></tr>
+  </table>
+  <p>左边那棵树里，10 不能是 2 的左孩子（10 &gt; 2 违反 BST）。但在右边的堆里，<b>10 可以是 2 的左孩子</b>——只要 2 ≤ 10 就行，完全不管 10 和右孩子 4 谁大谁小。</p>
+  <div class="thm box">
+    <div class="box-title">为什么这样也够：传递性</div>
+    <p>从根出发沿<b>任意</b>路径走，因为每一步都满足「父 ≤ 子」，所以整条路径上的值<b>只增不减</b>。例如 \(4 \le 9 \le 15 \le 17\) 推出 \(4 \le 17\)。对每个结点都能这样串起来，于是<b>根是全局最小</b>。</p>
+    <p>代价是：<b>堆不能做 BST 的事</b>。你想查「值 10 在哪」？没有向左还是向右的指引，只能整个扫一遍。堆拿到的信息恰好够回答「谁最小」，多一点都不给。</p>
+  </div>
+  <p>课件的下一问是：<b>哪种树形能既让数组排得紧凑、又让修复路径尽量短？</b>——答案就是即将出场的完全二叉树。</p>
+
+  <h3 id="lec23-p4-3">4.3 二叉堆的诞生与定义 <span class="en">Birth and Definition of the Binary Heap</span></h3>
+  <table class="truth">
+    <tr><th>时间</th><th>人物</th><th>贡献</th></tr>
+    <tr><td>1964</td><td>J. W. J. Williams</td><td>在 Heapsort 中提出二叉堆（Algorithm 232）</td></tr>
+    <tr><td>同年稍后</td><td>Robert W. Floyd</td><td>给出自底向上建堆的方法（Algorithm 245）</td></tr>
+  </table>
+  <div class="def box">
+    <div class="box-title">二叉堆（binary heap）的定义</div>
+    <p>一棵<b>完全二叉树（complete binary tree）</b>，并且满足<b>堆序（heap order）</b>。两个条件缺一不可：</p>
+    <ul>
+      <li><b>形状（shape）</b>：除了最后一层，每层都是满的；最后一层从<b>左边</b>开始填。这保证了 n 个键正好占满数组的 1 到 n 号格子，中间没有空洞。</li>
+      <li><b>序（order）</b>：最小堆里 <b>父 ≤ 子</b>；最大堆里父 ≥ 子。（Treap 里的「优先级沿路径递增」正是同一件事。）</li>
+    </ul>
+    <p>课件那棵树：4 为根，孩子 9、6；9 的孩子 15、12；6 的孩子 10、8；15 的孩子 20、17。逐条检查父子关系都满足 ≤，所以是一个最小堆。</p>
+  </div>
+  <p>为什么「根是最小」可以 \(O(1)\) 回答：不用遍历，只需引用 4.2 的传递性论证。这也是下面几节所有操作的合法性基础。</p>
+</section>
+
+<section id="lec23-p5">
+  <h2>Part 5 · 用数组表示完全二叉树 <span class="en">A Complete Tree in a 1-Indexed Array</span></h2>
+
+  <h3 id="lec23-p5-1">5.1 1-索引数组 <span class="en">1-Indexed Array</span></h3>
+  <p>用<b>和线段树完全相同的编号方式</b>：按层从左到右，从 1 开始编号。</p>
+  <table class="truth">
+    <tr><th>下标</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th></tr>
+    <tr><td>键</td><td>4</td><td>9</td><td>6</td><td>15</td><td>12</td><td>10</td><td>8</td><td>20</td><td>17</td></tr>
+  </table>
+  <p>树形：1 号是根；2、3 是它的孩子；4、5 是 2 的孩子；6、7 是 3 的孩子；8、9 是 4 的孩子。最后一层新增了下标 8 和 9。<b>一棵有 n 个键的完全树，正好填满 1 到 n 号格子</b>——这就是「完全」这个要求的全部收益：<b>不需要任何指针，父子的位置关系可以用算术直接算出来</b>。</p>
+
+  <h3 id="lec23-p5-2">5.2 父子下标与叶子边界 <span class="en">Parent/Child Indices and the Leaf Boundary</span></h3>
+  <div class="def box">
+    <div class="box-title">三个公式</div>
+    <table class="truth">
+      <tr><th>位置</th><th>下标</th><th>以 i = 2 为例</th></tr>
+      <tr><td>父（仅当 i &gt; 1）</td><td>\(\lfloor i/2 \rfloor\)</td><td>1</td></tr>
+      <tr><td>左孩子（仅当 \(2i \le n\)）</td><td>\(2i\)</td><td>4</td></tr>
+      <tr><td>右孩子（仅当 \(2i+1 \le n\)）</td><td>\(2i+1\)</td><td>5</td></tr>
+    </table>
+    <p>记忆法：<b>往上是整除 2，往下是乘 2（左）和乘 2 加 1（右）</b>。这三个公式就是「完全二叉树」换成「数组」后剩下的全部。</p>
+  </div>
+  <p>再看<b>叶子边界</b>。一个结点是内部结点 ⟺ 它有左孩子 ⟺ \(2i \le n\)，等价于</p>
+  <p class="formula">\(i \le \lfloor n/2 \rfloor.\)</p>
+  <p>以 n = 9 为例：\(i \le 4\) 的 1–4 号是内部结点，5–9 号全是叶子。下一个新键应该放进<b>第 10 号</b>格子（正好接在最后一个叶子的右边，保持「最后一层从左往右填」）。</p>
+
+  <h3 id="lec23-p5-3">5.3 C++ 中的布局 <span class="en">The C++ Layout</span></h3>
+<pre><code>vector&lt;int&gt; heap(1);                    // 0 号格子留空不用
+int n = (int)(heap.size() - 1);         // 堆里键的个数</code></pre>
+  <div class="ex box">
+    <div class="box-title">为什么 0 号格子要空着</div>
+    <p>如果从 0 开始编号，父子公式会变成 <code>left = 2i+1</code>、<code>right = 2i+2</code>、<code>parent = (i-1)/2</code>——能用，但每个公式都多一处加减，且「整除 2 就是父」这个漂亮的对称性会消失。<b>牺牲一个格子换公式的干净</b>，是数据结构里非常典型的取舍。所以 <code>vector&lt;int&gt; heap(1)</code> 先放一个占位元素。</p>
+  </div>
+  <p>由此：<code>heap[1]</code> 是根（只要至少有一个键）；新键放进 <code>n+1</code> 号格子；删掉最后一个键后，那个空位留在原处，0 号格子依然不用。</p>
+</section>
+
+<section id="lec23-p6">
+  <h2>Part 6 · 插入与上浮 <span class="en">Insert and Sift Up</span></h2>
+
+  <h3 id="lec23-p6-1">6.1 追加 + sift up <span class="en">Append Then Sift Up</span></h3>
+  <div class="def box">
+    <div class="box-title">插入前要先想清楚两件事</div>
+    <ul>
+      <li><b>正确性</b>：既要保住「完全」的形状，又要恢复堆序。</li>
+      <li><b>运行时间</b>：要证明修复只沿<b>一条</b>路径走，并给这条路径的长度定界。</li>
+    </ul>
+    <p>每次交换之后，都要问：<b>还有哪条边可能违反堆序？</b>这个提问方式是后面两个算法（上浮、下沉）的共同骨架。</p>
+  </div>
+  <p>插入 2 到一个已有 9 个键的最小堆：<b>先放到 10 号格子</b>（保持完全形状，这一步不破坏任何已有边，只可能破坏「新结点与它父亲」这一条边），然后<b>只要比父亲小就往上换</b>。</p>
+<pre><code>void sift_up(vector&lt;int&gt;&amp; heap, int i) {
+    while (i &gt; 1) {
+        int parent = i / 2;
+        if (heap[parent] &lt;= heap[i])
+            break;
+        swap(heap[parent], heap[i]);
+        i = parent;
+    }
+}
+
+void insert(vector&lt;int&gt;&amp; heap, int x) {
+    heap.push_back(x);
+    int i = (int)(heap.size() - 1);
+    sift_up(heap, i);
+}</code></pre>
+  <p>走查插入 2：新键落在 10 号（2 &lt; 12，换）→ 5 号（2 &lt; 9，换）→ 2 号（2 &lt; 4，换）→ 1 号，成为根，循环因 <code>i &gt; 1</code> 不成立而结束。整条路径 10 → 5 → 2 → 1，长度就是树的深度。</p>
+
+  <h3 id="lec23-p6-2">6.2 为什么上浮正确 <span class="en">Why Sift-Up Works</span></h3>
+  <div class="thm box">
+    <div class="box-title">两条都要保</div>
+    <p><b>形状</b>：只在末尾追加，再在<b>同一条路径上</b>交换值（不移动结点本身），所以「完全二叉树」的形状从头到尾没变。</p>
+    <p><b>序</b>：循环的不变式是「<b>除了 <code>i</code> 与它父亲之间那条边，其余所有边都满足堆序</b>」。每次交换后，<code>i</code> 挪到父亲的位置，唯一可能违反的边也随之上移一层；当 <code>i</code> 到根时，<b>根没有父亲，没有边可违反</b>，循环终止且所有边都合法。</p>
+    <p>交换本身不会破坏其它边的原因：交换的是一对父子，父原来 ≤ 自己的另一个孩子，交换后新父亲（原来那个更小的孩子）更小，所以另一条边依然成立。</p>
+  </div>
+</section>
+
+<section id="lec23-p7">
+  <h2>Part 7 · 删除与下沉 <span class="en">Pop and Sift Down</span></h2>
+
+  <h3 id="lec23-p7-1">7.1 换根 + sift down <span class="en">Replace the Root</span></h3>
+  <p>删除最小值的难点：<b>根被拿走后，树就断了</b>。做法是<b>把最后一个键搬到根上</b>，再让它在堆里「下沉」到合适的位置。这样形状仍然是完全二叉树（末尾少一个，依然从左往右填满）。</p>
+<pre><code>int top(const vector&lt;int&gt;&amp; heap) {
+    return heap[1];
+}
+
+void pop(vector&lt;int&gt;&amp; heap) {
+    heap[1] = heap.back();
+    heap.pop_back();
+    if (heap.size() &gt; 1)
+        sift_down(heap, 1);
+}</code></pre>
+  <p>搬完之后，<b>唯一可能违反堆序的地方就在根</b>——因为除了根的两个孩子，其它所有父子关系都是原来的、没动过。所以只需要调用一次 <code>sift_down(heap, 1)</code>。注意那个 <code>if (heap.size() &gt; 1)</code>：删到只剩 0 个键时（此时 size 变成 1，只剩占位的 0 号格子）不能去访问 <code>heap[1]</code>。</p>
+
+  <h3 id="lec23-p7-2">7.2 为什么抬较小的孩子 <span class="en">Why Raise the Smaller Child</span></h3>
+  <p>替换上来的键是 9，两个孩子是 3 和 5。两种抬法对比：</p>
+  <table class="truth">
+    <tr><th>抬谁</th><th>结果</th><th>是否合法</th></tr>
+    <tr><td>抬 5（较大）</td><td>5 到根，3 仍是 9 的孩子</td><td><b>不合法</b>：5 → 3 这条边仍违反（5 &gt; 3）</td></tr>
+    <tr><td>抬 3（较小）</td><td>3 到根，两个孩子 9 和 5</td><td><b>合法</b>：两条根边都满足</td></tr>
+  </table>
+  <div class="thm box">
+    <div class="box-title">一般论证</div>
+    <p>设两个孩子是 \(c_L, c_R\)，取<b>较小</b>的那个 \(c_{\min}\) 上来。那么另一条根边变成 \(\text{原值} \le c_{\max}\)——因为 \(c_{\min}\) 是较小的，原值只需 ≤ \(c_{\min}\) 就能保证也 ≤ \(c_{\max}\)。<b>抬小的那个，另一条边就自动随之满足</b>。</p>
+    <p>反过来抬大的那个，小的那个留在下面，而「大的父、小的子」立刻违反堆序，还得继续修——等于给自己多找一次麻烦。</p>
+  </div>
+
+  <h3 id="lec23-p7-3">7.3 为什么下沉正确 <span class="en">Why Sift-Down Works</span></h3>
+<pre><code>void sift_down(vector&lt;int&gt;&amp; heap, int i) {
+    int n = (int)(heap.size() - 1);
+    while (i &lt;= n / 2) {                       // i 还有孩子
+        int child = 2 * i;
+        int right = child + 1;
+        if (right &lt;= n &amp;&amp; heap[right] &lt; heap[child])
+            child = right;                     // 挑较小的孩子
+        if (heap[i] &lt;= heap[child])
+            break;                             // 已经有序
+        swap(heap[i], heap[child]);
+        i = child;
+    }
+}</code></pre>
+  <p>逐行看三个细节：<b><code>i &lt;= n / 2</code></b> 正是 5.2 节的「内部结点判别式」，等价于 \(2i \le n\) 即「有左孩子」；<b><code>right &lt;= n &amp;&amp;</code></b> 保证右孩子真实存在才去比较它（否则会读越界）；<b><code>heap[i] &lt;= heap[child]</code> 就 break</b>——一旦父已经不大于较小的孩子，剩下的那条边自然也满足，可以整个停下。</p>
+  <p>走查：根是 4，孩子 9 和 6 → 小的 6 上来，4 落到 3 号位置；3 号的孩子 10、8 → 小的 8 上来，4 落到 7 号；7 号是叶子（\(7 &gt; n/2\)），循环结束。结果所有边都满足堆序，2 已经被删掉，其余键一个不少。</p>
+  <p>与上浮对照：<b>上浮只需比较一条边（与父亲），下沉要比较两条（两个孩子）</b>，因为一个结点只有一个父亲、却可能有两个孩子。</p>
+
+  <h3 id="lec23-p7-4">7.4 高度为什么是对数 <span class="en">Why the Height Is Logarithmic</span></h3>
+  <div class="def box">
+    <div class="box-title">n 个结点的完全二叉树能有多高</div>
+    <p>设最后一层的深度为 h（根深度为 0）。<b>h 层以上的满层</b>一共 \(2^h - 1\) 个结点；第 h 层有<b>至少 1 个、至多 \(2^h\)</b> 个结点。于是</p>
+    <p class="formula">\((2^h - 1) + 1 \;\le\; n \;\le\; (2^h - 1) + 2^h \quad\Longrightarrow\quad 2^h \le n \le 2^{h+1} - 1\)</p>
+    <p class="formula">\(h = \lfloor \log_2 n \rfloor.\)</p>
+    <p>关键在左边的等号：<b>最后一层至少有一个结点</b>——这正是「完全」的定义（最后一层必须从左往右填，不能整个空着）。所以高度不会比 \(\lfloor\log_2 n\rfloor\) 更小，也不会更大。</p>
+  </div>
+
+  <h3 id="lec23-p7-5">7.5 复杂度与任意删键 <span class="en">Costs and Deleting an Arbitrary Key</span></h3>
+  <p>每次交换只把键移动一层，每个操作只沿一条根到叶的路径，于是：</p>
+  <table class="truth">
+    <tr><th>操作</th><th>数组堆代价</th></tr>
+    <tr><td><code>top()</code></td><td>\(O(1)\)</td></tr>
+    <tr><td><code>insert(x)</code></td><td>\(O(\log n)\)，另需为新元素留空间</td></tr>
+    <tr><td><code>pop()</code></td><td>\(O(\log n)\)</td></tr>
+  </table>
+  <div class="warn box">
+    <div class="box-title">一个容易被忽略的例外：vector 扩容</div>
+    <p><code>push_back</code> 偶尔会触发<b>重新分配（reallocation）</b>：容量不够时分配一块更大的内存、把 n 个元素全拷过去，这一次就是 <b>Θ(n)</b>。所以严格说单次 <code>insert</code> 不是最坏 \(O(\log n)\)，而是<b>摊还</b> \(O(\log n)\)（因为扩容按倍数增长，n 次 push 总拷贝量是 Θ(n)）。</p>
+  </div>
+  <div class="ex box">
+    <div class="box-title">删任意一个键</div>
+    <p>标准堆接口只能看堆顶，但如果<b>手里有那个键的下标</b>（例子里要删 9，它在 2 号位置），可以做同样的事：<b>把最后一个键搬到这个位置、删掉末尾，然后修</b>。修的方向不一定：<b>搬来的键如果太大就往下沉，如果太小就往上浮</b>——两种情况都只看一条路径，所以还是 \(O(\log n)\)。</p>
+  </div>
+</section>
+
+<section id="lec23-p8">
+  <h2>Part 8 · 自底向上建堆 Θ(n) <span class="en">Bottom-Up Construction in Θ(n)</span></h2>
+
+  <h3 id="lec23-p8-1">8.1 重复插入为什么慢 <span class="en">Why Repeated Insertion Is Slow</span></h3>
+  <p>手上已有 11 个值：13 5 14 2 18 6 11 9 15 3 8，要整理成最小堆。最直接的办法是<b>从空堆开始，一个个 insert</b>。</p>
+  <div class="warn box">
+    <div class="box-title">最坏情况 Θ(n log n)</div>
+    <p>如果输入<b>递减</b>，每来一个新最小值，它都要从叶子一路浮到根。n 次插入，每次最多 \(\log n\) 层，总计 \(\Theta(n\log n)\)。这没什么错，但对「我手里已经有一整个数组」这个场景来说，太慢了。</p>
+  </div>
+
+  <h3 id="lec23-p8-2">8.2 自底向上算法 <span class="en">The Bottom-Up Algorithm</span></h3>
+  <div class="def box">
+    <div class="box-title">目标</div>
+    <p>把 1 到 n 号格子里的 n 个键<b>原地（in place）</b>重排成最小堆，0 号格子继续保留。<b>方法：从最后一个内部结点开始，逆着数组下标顺序，对每个结点跑一次 sift_down。</b></p>
+    <p>要回答两个问题：<b>正确性</b>——每次调用时，为什么两个孩子的子树都已经就绪？<b>运行时间</b>——为什么所有调用加起来是 Θ(n)？</p>
+  </div>
+  <p>n = 11，所以 \(\lfloor n/2 \rfloor = 5\)，从 5 号开始倒着走到 1 号。6 到 11 号是叶子，<b>每个叶子本身就是一个合法的单结点堆</b>，不用管。</p>
+<pre><code>void build_heap(vector&lt;int&gt;&amp; heap) {
+    int n = (int)(heap.size() - 1);
+    for (int i = n / 2; i &gt;= 1; --i) {
+        sift_down(heap, i);
+    }
+}</code></pre>
+  <div class="ex box">
+    <div class="box-title">完整走查（初始 13 5 14 2 18 6 11 9 15 3 8）</div>
+    <table class="truth">
+      <tr><th>i</th><th>动作</th><th>数组</th></tr>
+      <tr><td>5</td><td>18 的孩子是 3、8，抬 3</td><td>13 5 14 2 <b>3</b> 6 11 9 15 <b>18</b> 8</td></tr>
+      <tr><td>4</td><td>2 ≤ 9，不动</td><td>不变</td></tr>
+      <tr><td>3</td><td>14 的孩子 6、11，抬 6</td><td>13 5 <b>6</b> 2 3 <b>14</b> 11 9 15 18 8</td></tr>
+      <tr><td>2</td><td>5 的孩子 2、3，抬 2</td><td>13 <b>2</b> 6 <b>5</b> 3 14 11 9 15 18 8</td></tr>
+      <tr><td>1</td><td>13→2→3→8 连沉三层</td><td><b>2 3 6 5 8 14 11 9 15 18 13</b></td></tr>
+    </table>
+    <p>最终结果与课件一致。注意最后一步：13 走 1→2→5→11 三个交换，是全场最深的一次。</p>
+  </div>
+
+  <h3 id="lec23-p8-3">8.3 正确性 <span class="en">Correctness</span></h3>
+  <div class="thm box">
+    <div class="box-title">不变式（invariant）</div>
+    <p><b>在处理下标 i 之前，所有以大于 i 的下标为根的子树都是最小堆。</b></p>
+    <ul>
+      <li><b>起点</b>：从 \(\lfloor n/2\rfloor\) 开始扫——这正是「最后一个内部结点」。比它大的下标全是叶子，单结点树天然是合法的堆，不变式成立。</li>
+      <li><b>保持</b>：处理 i 时，它的两个孩子下标是 \(2i\) 和 \(2i+1\)，<b>都大于 i</b>，所以都已经处理过、都是合法的堆。而 <code>sift_down</code> 恰好只需要「两个子树是堆」这一个前提，它就能把以 i 为根的整棵子树修好。</li>
+      <li><b>结束</b>：处理完 1 号之后，以根为根的树（也就是整棵树）是最小堆。</li>
+    </ul>
+    <p>这个「逆序扫、每次依赖已处理过的更大下标」的论证，和第 17 课线段树 <code>build</code>、第 18 课 <code>pull</code> 的思路完全一样——<b>先修小结构，再往上合并</b>。</p>
+  </div>
+
+  <h3 id="lec23-p8-4">8.4 数下沉步数 <span class="en">Counting the Downward Steps</span></h3>
+  <p><b>关键问题</b>：一共会发生多少次交换？设 \(h(i)\) 是以 i 为根的子树的高度（向下最长路径的边数），那么第 i 次调用最多交换 \(h(i)\) 次。所以总交换次数 ≤ \(\sum_i h(i)\)。</p>
+  <div class="def box">
+    <div class="box-title">换个角度数：按「第几步」分类</div>
+    <p>与其对每个结点算它的高度，不如问：<b>有多少个结点能往下走至少 h 步？</b>记这个数为 \(A_h\)。一个高度为 3 的结点，会对 \(A_1, A_2, A_3\) 各贡献一次，于是</p>
+    <p class="formula">\(\sum_i h(i) = A_1 + A_2 + A_3 + \cdots\)</p>
+    <p>两种数法得到同一个和——这就是「换个求和顺序」的记账技巧，和第 20 课的摊还思想一脉相承。</p>
+  </div>
+  <p>怎么算 \(A_h\)？<b>要想知道结点 i 能不能往下走 h 步，就试着往下走 h 步</b>。而方向无所谓，走<b>左孩子</b>得到的下标最小（每步都选较小的那个孩子），所以：</p>
+  <p class="formula">\(i \;\to\; 2i \;\to\; 4i \;\to\; \cdots \;\to\; 2^h i\)</p>
+  <p>「存在 h 层后代」⟺ 这个最小下标没越界：</p>
+  <p class="formula">\(2^h i \le n \quad\Longleftrightarrow\quad i \le \left\lfloor \frac{n}{2^h} \right\rfloor \quad\Longrightarrow\quad A_h = \left\lfloor \frac{n}{2^h} \right\rfloor.\)</p>
+  <div class="ex box">
+    <div class="box-title">用课件那棵 n = 11 的树验证</div>
+    <p>\(A_1 = \lfloor 11/2 \rfloor = 5\)，\(A_2 = \lfloor 11/4 \rfloor = 2\)，\(A_3 = \lfloor 11/8 \rfloor = 1\)，\(A_4 = \lfloor 11/16 \rfloor = 0\)。<b>总预算 = 5 + 2 + 1 = 8 步</b>。</p>
+    <p>反例检验：3 号结点走左孩子 3 → 6 → 12，12 越界了（n = 11），所以 3 号的高度小于 2——而 \(A_2 = 2\) 数的是 1 号和 2 号（1→2→4 得 4 ≤ 11 ✓，2→4→8 得 8 ≤ 11 ✓），确实不含 3 号。公式对得上。</p>
+  </div>
+
+  <h3 id="lec23-p8-5">8.5 为什么是 Θ(n) <span class="en">Why It Is Θ(n)</span></h3>
+  <p>把 \(A_h\) 代回去，得到一个<b>几何级数</b>：</p>
+  <p class="formula">\(S = \sum_i h(i) = \sum_{h\ge 1} A_h = \sum_{h \ge 1}\left\lfloor \frac{n}{2^h}\right\rfloor \le \frac{n}{2} + \frac{n}{4} + \frac{n}{8} + \cdots = n.\)</p>
+  <div class="thm box">
+    <div class="box-title">为什么直觉上「底部结点太多、根本沉不下去」</div>
+    <p>\(\sum n/2^h = n\) 这个等比和的含义是：<b>能沉 1 步的结点占一半（n/2），能沉 2 步的占四分之一，能沉 3 步的占八分之一……</b>而最深能沉 \(\log n\) 步的结点只有 <b>1 个</b>（根）。所以「有几层」虽然是对数级，但「能在深层次挣扎的结点数」指数级地少——两者相乘起来恰好是 n。</p>
+    <p>这和「逐个插入」形成鲜明对照：插入是<b>每个结点都可能浮到根</b>（\(\Theta(\log n)\) 每个，n 个 = Θ(n log n)）；建堆是<b>绝大多数结点只浮 0 到 1 层</b>。</p>
+  </div>
+  <p>再补上每次调用本身的开销：每次 sift_down 的固定成本 O(1)，共调用 \(\lfloor n/2 \rfloor\) 次，所以</p>
+  <p class="formula">\(T(n) = O\left(1 + \left\lfloor\frac{n}{2}\right\rfloor + S\right) = O(n).\)</p>
+  <p>下界一侧：<b>不管输入已经多有序，那个倒序扫描都会老老实实跑 \(\lfloor n/2\rfloor\) 次调用</b>，所以 \(T(n) = \Omega(n)\)。两侧合起来：</p>
+  <div class="thm box">
+    <div class="box-title">结论</div>
+    <p class="formula">\(\text{自底向上建堆} = \Theta(n).\)</p>
+    <p>这不是「平均 n」，而是<b>对任何输入的严格线性时间</b>，而且只用 O(1) 额外空间。</p>
+  </div>
+</section>
+
+<section id="lec23-p9">
+  <h2>Part 9 · 堆排序与总结 <span class="en">Heapsort and Summary</span></h2>
+
+  <h3 id="lec23-p9-1">9.1 原地堆排序 <span class="en">Heapsort in the Input Array</span></h3>
+  <div class="def box">
+    <div class="box-title">把「取出的最大值」放在哪里</div>
+    <p>堆排序的想法：<b>建一个最大堆，每次把堆顶（最大值）和最末尾的元素交换</b>。最大值就到了数组末尾——那里是它的最终位置；然后<b>在缩短了 1 的前缀里</b>重新下沉修复。前缀始终是最大堆，后缀始终是「已排好的最大的那些数」。</p>
+    <p>整个过程<b>只用原数组，不需要额外空间</b>（0 号格子依旧保留）。</p>
+  </div>
+<pre><code>void heap_sort(vector&lt;int&gt;&amp; a) {
+    int n = (int)(a.size() - 1);
+    for (int i = n / 2; i &gt;= 1; --i) {
+        sift_down_max(a, n, i);          // 阶段一：O(n) 建最大堆
+    }
+    for (int end = n; end &gt; 1; --end) {
+        std::swap(a[1], a[end]);         // 最大值归位
+        sift_down_max(a, end - 1, 1);    // 阶段二：在更短的前缀里修复
+    }
+}</code></pre>
+<pre><code>void sift_down_max(vector&lt;int&gt;&amp; a, int n, int i) {
+    while (i &lt;= n / 2) {
+        int child = 2 * i;
+        if (child &lt; n &amp;&amp; a[child + 1] &gt; a[child]) {
+            ++child;                      // 挑较大的孩子
+        }
+        if (a[i] &gt;= a[child]) return;
+        std::swap(a[i], a[child]);
+        i = child;
+    }
+}</code></pre>
+  <div class="ex box">
+    <div class="box-title">为什么 <code>sift_down_max</code> 多了一个参数 n</div>
+    <p>因为后缀已经排好、<b>不能再被搅动</b>。传进去的 n 是「<b>活跃前缀的末尾下标</b>」，函数只在前缀范围内下探，后缀就被自然地隔在外面了。原本的 <code>sift_down</code> 是用 <code>heap.size()-1</code> 算这个边界的，这里改由调用方传入。</p>
+    <p>另一个细节：判断右孩子用的是 <code>child &lt; n</code>（而不是 <code>right &lt;= n</code>）——因为 <code>right = child + 1</code>，两者等价，只是写法更短。</p>
+  </div>
+  <div class="ex box">
+    <div class="box-title">走查 [7, 2, 9, 4, 1, 6]</div>
+    <table class="truth">
+      <tr><th>阶段</th><th>动作</th><th>数组</th></tr>
+      <tr><td>建堆 i=3</td><td>9 ≥ 6，不动</td><td>7 2 9 4 1 6</td></tr>
+      <tr><td>建堆 i=2</td><td>2 与 4 换</td><td>7 4 9 2 1 6</td></tr>
+      <tr><td>建堆 i=1</td><td>7 与 9 换</td><td><b>9</b> 4 7 2 1 6</td></tr>
+      <tr><td>end=6</td><td>9 ↔ 6，前缀 5 内下沉 → 7 上来</td><td>7 4 6 2 1 | <b>9</b></td></tr>
+      <tr><td>end=5</td><td>7 ↔ 1，6 上来</td><td>6 4 1 2 | <b>7 9</b></td></tr>
+      <tr><td>end=4</td><td>6 ↔ 2，4 上来</td><td>4 2 1 | <b>6 7 9</b></td></tr>
+      <tr><td>end=3</td><td>4 ↔ 1，2 上来</td><td>2 1 | <b>4 6 7 9</b></td></tr>
+      <tr><td>end=2</td><td>2 ↔ 1，结束</td><td><b>1 2 4 6 7 9</b></td></tr>
+    </table>
+    <p>竖线左边是活跃前缀（始终是最大堆），右边是已排好的后缀。</p>
+  </div>
+
+  <h3 id="lec23-p9-2">9.2 代价与不稳定性 <span class="en">Costs and Stability</span></h3>
+  <table class="truth">
+    <tr><th>阶段</th><th>代价</th></tr>
+    <tr><td>自底向上建堆</td><td>\(\Theta(n)\)</td></tr>
+    <tr><td>n−1 次「最大值归位 + 修复」</td><td>\(O(n\log n)\)</td></tr>
+    <tr><td>额外空间（迭代版 sift）</td><td>\(O(1)\)</td></tr>
+  </table>
+  <div class="warn box">
+    <div class="box-title">堆排序不是稳定排序</div>
+    <p>输入 <code>2ᴬ, 2ᴮ, 1</code>，按值排序后应该是 <code>1, 2ᴬ, 2ᴮ</code>（保持两个 2 原来的先后）。但堆排序给出的是 <b><code>1, 2ᴮ, 2ᴬ</code></b>：建堆时 2ᴬ 被换到别处，2ᴬ 与 2ᴮ 的相对顺序就乱了。</p>
+    <p>根本原因是<b>交换是长距离的</b>——它跨越了大半个数组，而稳定排序要求相等元素之间不能互相越过。归并排序（第 10 课）之所以稳定，就是因为合并时用 <code>&lt;=</code> 永远优先取左半边。</p>
+  </div>
+
+  <h3 id="lec23-p9-3">9.3 总结与下一步 <span class="en">Summary and What Comes Next</span></h3>
+  <table class="truth">
+    <tr><th>操作</th><th>它触及哪里</th><th>时间</th></tr>
+    <tr><td>top</td><td>根</td><td>\(O(1)\)</td></tr>
+    <tr><td>insert</td><td>一条向上的路径</td><td>\(O(\log n)\) 堆操作</td></tr>
+    <tr><td>pop</td><td>一条向下的路径</td><td>\(O(\log n)\)</td></tr>
+    <tr><td>build_heap</td><td>按下标逆序处理内部结点</td><td>\(\Theta(n)\)</td></tr>
+    <tr><td>heap_sort</td><td>一个每次缩短的活跃前缀</td><td>\(O(n\log n)\)</td></tr>
+  </table>
+  <div class="thm box">
+    <div class="box-title">📌 一句话记住二叉堆</div>
+    <p><b>完全树给了我们「数组下标」和「对数高度」；堆序给了我们「下一个要取的键就在根上」。</b>这两件事加起来，就足以在 \(O(1)\) 空间开销、无指针的情况下支持优先队列的全部操作。</p>
+  </div>
+  <div class="ex box">
+    <div class="box-title">下一讲的问题：两个堆能不能更快地合并？</div>
+    <p>场景：两个服务队列现在要共用一个工人，需要把两个堆的优先级合成一个，而且之后还要能继续插入。</p>
+    <p>用二叉堆的笨办法：<b>把两个堆的键拷进同一个数组，再用 Θ(n) 建堆</b>。总代价与两边元素总数成线性——不差，但「合并」这个操作本身被降级成了「重建」。</p>
+    <p><b>能不能换一种堆结构，让合并这一步更快？</b>这就是下一讲（可并堆 / mergeable heap）的出发点：让「合并」成为一个独立的、便宜的操作，而不是偷偷做一次重建。</p>
+  </div>
+
+  <h3 id="lec23-p9-4">9.4 词汇表 <span class="en">Vocabulary</span></h3>
+  <div class="vocab">
+    <div class="vocab-title">词汇表 Key Vocabulary</div>
+    <ul>
+      <li><b>priority queue</b> — 优先队列：反复取出优先级最高元素的 ADT（insert / top / pop）</li>
+      <li><b>comparator</b> — 比较器：决定谁优先级更高的规则；为真表示 b 优先于 a</li>
+      <li><b>strict weak ordering</b> — 严格弱序：非自反 + 非对称 + 传递，标准库对比较器的要求</li>
+      <li><b>equivalent priority</b> — 优先级等价：两个方向比较都为假，队列分不出高下（不等于相等）</li>
+      <li><b>functor / function object</b> — 函数对象：带 <code>operator()</code> 的结构体，可作为比较器类型</li>
+      <li><b>decltype(&amp;cmp)</b> — 取函数指针类型；函数指针无默认构造，须在构造时传入</li>
+      <li><b>max-heap / min-heap</b> — 最大堆 / 最小堆：父 ≥ 子 / 父 ≤ 子</li>
+      <li><b>binary heap</b> — 二叉堆：完全二叉树 + 堆序（Williams 1964）</li>
+      <li><b>complete binary tree</b> — 完全二叉树：除最后一层外全满，最后一层从左往右填</li>
+      <li><b>heap order</b> — 堆序：父 ≤ 子（最小堆）；保证根是极值（靠传递性）</li>
+      <li><b>1-indexed array</b> — 1-索引数组：0 号留空，root 在 1</li>
+      <li><b>parent index</b> — 父下标：\(\lfloor i/2 \rfloor\)（i &gt; 1 时存在）</li>
+      <li><b>left / right child index</b> — 左/右孩子下标：\(2i\) / \(2i+1\)（须 ≤ n）</li>
+      <li><b>internal node</b> — 内部结点：有左孩子，即 \(i \le \lfloor n/2\rfloor\)</li>
+      <li><b>sift up / percolate up</b> — 上浮：新插入的键与父亲比较，小则上移</li>
+      <li><b>sift down / percolate down</b> — 下沉：替换的根与<b>较小的孩子</b>比较，大则下移</li>
+      <li><b>reallocation</b> — 重新分配：vector 扩容拷贝 Θ(n)，使 insert 的界变成摊还</li>
+      <li><b>bottom-up construction</b> — 自底向上建堆：从 \(\lfloor n/2\rfloor\) 倒序 sift_down，Θ(n)（Floyd 1964）</li>
+      <li><b>in place</b> — 原地：只用原数组，O(1) 额外空间</li>
+      <li><b>geometric series</b> — 几何级数：\(n/2+n/4+\cdots = n\)，建堆 Θ(n) 的算式核心</li>
+      <li><b>heapsort</b> — 堆排序：最大堆 + 反复把堆顶换到末尾</li>
+      <li><b>active prefix / sorted suffix</b> — 活跃前缀 / 已排序后缀：堆排序的两个区段</li>
+      <li><b>stable sort</b> — 稳定排序：相等元素保持原来的相对顺序；堆排序不稳定</li>
+      <li><b>mergeable heap</b> — 可并堆：支持高效合并两个堆的结构（下一讲）</li>
+    </ul>
+  </div>
 </section>
 </div>
 </main>
