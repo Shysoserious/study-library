@@ -1431,7 +1431,7 @@ window.MathJax = {
 
 <div class="thm box">
   <span class="box-title">🎯 引理：任何整数 \(n>1\) 都能被某个素数整除</span>
-  <p>若 \(n\) 是素数则显然。否则 \(n=ab\)（\(a,b<n\)）。若 \(a\) 或 \(b\) 是素数则得证；否则继续分解，数字越来越小，最终必停在一个素数因子上。（后面 LN4 用强归纳法可更简洁地证明，甚至更强的「素分解」定理。）</p>
+  <p>若 \(n\) 是素数则显然。否则 \(n=ab\)（\(a,b&lt;n\)）。若 \(a\) 或 \(b\) 是素数则得证；否则继续分解，数字越来越小，最终必停在一个素数因子上。（后面 LN4 用强归纳法可更简洁地证明，甚至更强的「素分解」定理。）</p>
 </div>
 
 <h3 id="ln3-4">3.4 分类讨论 <span class="zh">Proof by Cases</span></h3>
@@ -1686,8 +1686,8 @@ window.MathJax = {
 <h4>素分解 Prime Products</h4>
 <div class="thm box">
   <span class="box-title">🎯 定理：每个整数 \(n>1\) 都是素数的乘积</span>
-  <p><b>强归纳</b>：假设对一切 \(2\le i<n\) 成立，考虑 \(n\)。<br>
-  若 \(n\) 是素数，则显然。否则 \(n=km\)（\(2\le k,m<n\)）。由归纳假设，\(k=p_1\cdots p_u\)，\(m=q_1\cdots q_v\)，故 \(n=km=p_1\cdots p_u q_1\cdots q_v\) 是素数乘积。∎</p>
+  <p><b>强归纳</b>：假设对一切 \(2\le i&lt;n\) 成立，考虑 \(n\)。<br>
+  若 \(n\) 是素数，则显然。否则 \(n=km\)（\(2\le k,m&lt;n\)）。由归纳假设，\(k=p_1\cdots p_u\)，\(m=q_1\cdots q_v\)，故 \(n=km=p_1\cdots p_u q_1\cdots q_v\) 是素数乘积。∎</p>
 </div>
 
 <h4>邮资问题 Postage by Strong Induction</h4>
@@ -1723,7 +1723,7 @@ window.MathJax = {
   <span class="box-title">🎯 定理：\(4a^3+2b^3=c^3\) 无正整数解</span>
   <p>（对比费马大定理：\(a^n+b^n=c^n\) 对 \(n\ge 3\) 无正整数解，很难证；本题容易证。）<br>
   构造 \(S=\{a\in\mathbb{Z}^+\mid \exists b,c\in\mathbb{Z}^+,\ 4a^3+2b^3=c^3\}\)。假设定理不真，则 \(S\) 非空。<br>
-  由 WOP 取最小 \(a\in S\)。我们要证 \(a,b,c\) 必为偶，于是 \((a/2,b/2,c/2)\in S\) 且 \(a/2<a\)，矛盾。<br>
+  由 WOP 取最小 \(a\in S\)。我们要证 \(a,b,c\) 必为偶，于是 \((a/2,b/2,c/2)\in S\) 且 \(a/2&lt;a\)，矛盾。<br>
   证法：\(c^3\) 偶 ⇒ \(c\) 偶（奇数的奇次幂仍奇）。令 \(c=2c'\)，得 \(4a^3+2b^3=8c'^3\)，即 \(b^3=4c'^3-2a^3\) 为偶 ⇒ \(b\) 偶。令 \(b=2b'\)，得 \(a^3=2c'^3-4b'^3\) 为偶 ⇒ \(a\) 偶。故 \(a,b,c\) 全偶。∎</p>
 </div>
 
@@ -2442,7 +2442,7 @@ window.MathJax = {
 <h3 id="ln6-15">6.15 总结 <span class="zh">Summary</span></h3>
 <div class="thm box">
   <span class="box-title">🎯 本讲核心结论速查</span>
-  <p><b>带余除法</b>：\(a=qb+r,\ 0\le r<b\)，\(q=a\operatorname{div}b,\ r=a\bmod b\)。</p>
+  <p><b>带余除法</b>：\(a=qb+r,\ 0\le r&lt;b\)，\(q=a\operatorname{div}b,\ r=a\bmod b\)。</p>
   <p><b>欧几里得算法</b>：\(\gcd(a,b)=\gcd(b,r)\)，递归至 \(b=0\)；复杂度 \(O(\log b)\)。</p>
   <p><b>核心定理</b>：\(\gcd(a,b)=\operatorname{spc}(a,b)\)（最大公约数 = 最小正线性组合）。</p>
   <p><b>推论链</b>：\(\gcd(a,b)=\gcd(a,c)=1\Rightarrow\gcd(a,bc)=1\)；素数 \(p\mid ab\Rightarrow p\mid a\) 或 \(p\mid b\)；进而唯一分解定理。</p>
@@ -2605,7 +2605,7 @@ window.MathJax = {
 <div class="def box">
   <span class="box-title">📌 定义 · 状态的奇偶性（parity）</span>
   <p>把一个状态写成一串数（按行读）加空位坐标：\(S=\big((a_1,a_2,\dots,a_{15}),\ (i,j)\big)\)。</p>
-  <p>称一对 \((i,j)\) 为<b>逆序对（disordered pair）</b>，若 \(i<j\) 但 \(a_i>a_j\)（前面的数更大）。</p>
+  <p>称一对 \((i,j)\) 为<b>逆序对（disordered pair）</b>，若 \(i&lt;j\) 但 \(a_i>a_j\)（前面的数更大）。</p>
   <p class="formula">\(\operatorname{Parity}(S)=(\text{逆序对个数}+i)\bmod 2\)</p>
   <p>其中 \(i\) 是空位所在<b>行号</b>。</p>
 </div>
@@ -2921,6 +2921,55 @@ window.MathJax = {
   <p>除非特别说明，本课所有图都是<b>简单图</b>。</p>
 </div>
 
+<div class="figure">
+  <svg viewBox="0 0 700 205" width="700" role="img" aria-label="简单图、多重图、有向图对比">
+    <defs>
+      <marker id="g3arr" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto">
+        <path d="M0,0 L7,3 L0,6 Z" style="fill: var(--text)"/>
+      </marker>
+    </defs>
+    <g style="stroke: var(--text); stroke-width:1.6; fill:none;">
+      <line x1="72" y1="45" x2="42" y2="125"/>
+      <line x1="42" y1="125" x2="115" y2="125"/>
+      <line x1="115" y1="125" x2="72" y2="45"/>
+      <line x1="72" y1="45" x2="152" y2="72"/>
+    </g>
+    <g style="fill: var(--sv-pos)">
+      <circle cx="72" cy="45" r="6"/><circle cx="42" cy="125" r="6"/>
+      <circle cx="115" cy="125" r="6"/><circle cx="152" cy="72" r="6"/>
+    </g>
+    <text x="95" y="172" class="svg-muted" text-anchor="middle">(a) 简单图 simple graph</text>
+    <text x="95" y="190" class="svg-muted" text-anchor="middle">无重边 · 无自环 · 无方向</text>
+
+    <g style="stroke: var(--text); stroke-width:1.6; fill:none;">
+      <path d="M268 58 C236 80 236 100 268 122"/>
+      <path d="M292 58 C324 80 324 100 292 122"/>
+      <path d="M275 134 C268 166 293 166 286 134"/>
+    </g>
+    <g style="fill: var(--sv-pos)">
+      <circle cx="280" cy="52" r="6"/><circle cx="280" cy="128" r="6"/>
+    </g>
+    <text x="280" y="172" class="svg-muted" text-anchor="middle">(b) 多重图 multigraph</text>
+    <text x="280" y="190" class="svg-muted" text-anchor="middle">两条平行边（重边）+ 一个自环</text>
+
+    <g style="stroke: var(--text); stroke-width:1.6; fill:none;">
+      <line x1="480" y1="55" x2="558" y2="51" marker-end="url(#g3arr)"/>
+      <line x1="563" y1="61" x2="529" y2="124" marker-end="url(#g3arr)"/>
+      <line x1="511" y1="124" x2="477" y2="66" marker-end="url(#g3arr)"/>
+    </g>
+    <g style="fill: var(--sv-pos)">
+      <circle cx="470" cy="55" r="6"/><circle cx="570" cy="50" r="6"/><circle cx="520" cy="135" r="6"/>
+    </g>
+    <text x="456" y="46" class="svg-muted">u</text>
+    <text x="578" y="42" class="svg-muted">v</text>
+    <text x="520" y="155" class="svg-muted" text-anchor="middle">w</text>
+    <text x="530" y="172" class="svg-muted" text-anchor="middle">(c) 有向图 digraph</text>
+    <text x="530" y="190" class="svg-muted" text-anchor="middle">边带箭头，叫作弧 arc</text>
+  </svg>
+  <div class="figcap">图：三种图。<b>简单图</b>里一对顶点之间最多一条边、没有自环；<b>多重图</b>允许重边和自环（七桥问题就是多重图）；<b>有向图</b>的每条边都有方向，\(u\to v\) 与 \(v\to u\) 是两条不同的弧。</div>
+</div>
+
+
 <h3 id="ln8-4">8.4 子图 <span class="zh">Subgraphs</span></h3>
 <div class="def box">
   <span class="box-title">📌 定义 · 子图</span>
@@ -2931,6 +2980,50 @@ window.MathJax = {
   </ul>
   <p>注意：\(G'\) 自身必须是一个合法的图（边的端点都在 \(V'\) 中）。</p>
 </div>
+
+<div class="figure">
+  <svg viewBox="0 0 560 235" width="560" role="img" aria-label="子图">
+    <rect x="62" y="22" width="146" height="140" rx="14" style="fill: rgba(22,163,74,0.05); stroke: var(--sv-hl); stroke-width:1.4; stroke-dasharray:6 5"/>
+    <g style="stroke: var(--text); stroke-width:1.5; fill:none;">
+      <line x1="80" y1="45" x2="180" y2="40"/>
+      <line x1="180" y1="40" x2="232" y2="120"/>
+      <line x1="180" y1="40" x2="120" y2="135"/>
+      <line x1="120" y1="135" x2="232" y2="120"/>
+      <line x1="120" y1="135" x2="48" y2="128"/>
+    </g>
+    <g style="stroke: var(--sv-hl); stroke-width:2.4; fill:none;">
+      <line x1="80" y1="45" x2="180" y2="40"/>
+      <line x1="180" y1="40" x2="120" y2="135"/>
+    </g>
+    <g style="fill: var(--sv-pos)">
+      <circle cx="80" cy="45" r="6"/><circle cx="180" cy="40" r="6"/>
+      <circle cx="232" cy="120" r="6"/><circle cx="120" cy="135" r="6"/><circle cx="48" cy="128" r="6"/>
+    </g>
+    <text x="68" y="34" class="svg-muted">1</text>
+    <text x="184" y="30" class="svg-muted">2</text>
+    <text x="242" y="126" class="svg-muted">3</text>
+    <text x="126" y="155" class="svg-muted">4</text>
+    <text x="34" y="146" class="svg-muted">5</text>
+    <text x="135" y="220" class="svg-muted" text-anchor="middle">G：虚线框里是 V′ = {1,2,4}</text>
+
+    <text x="300" y="100" class="svg-muted" text-anchor="middle">取出</text>
+    <text x="300" y="118" class="svg-muted" text-anchor="middle">⟶</text>
+
+    <g style="stroke: var(--sv-hl); stroke-width:2.4; fill:none;">
+      <line x1="400" y1="50" x2="500" y2="45"/>
+      <line x1="500" y1="45" x2="440" y2="140"/>
+    </g>
+    <g style="fill: var(--sv-pos)">
+      <circle cx="400" cy="50" r="6"/><circle cx="500" cy="45" r="6"/><circle cx="440" cy="140" r="6"/>
+    </g>
+    <text x="388" y="40" class="svg-muted">1</text>
+    <text x="504" y="35" class="svg-muted">2</text>
+    <text x="446" y="160" class="svg-muted">4</text>
+    <text x="450" y="220" class="svg-muted" text-anchor="middle">G′ = (V′, E′)，E′ = {12, 24}</text>
+  </svg>
+  <div class="figcap">图：子图 \(G'=(V',E')\) 要求 \(V'\subseteq V\)、\(E'\subseteq E\)，并且 \(E'\) 中每条边的两个端点都必须落在 \(V'\) 里。只取一部分顶点、却不取它们之间的边，也算子图（叫<b>生成子图</b>的反面：只取顶点集时叫<b>诱导子图 induced subgraph</b>）；但「取了边却漏掉端点」就不是图。</div>
+</div>
+
 
 <h3 id="ln8-5">8.5 顶点的度 <span class="zh">Vertex Degrees</span></h3>
 <div class="def box">
@@ -2954,6 +3047,59 @@ window.MathJax = {
   <p class="formula">\(2|E|=\sum_{v\in V}\deg(v)\)</p>
   <p><b>直觉</b>：每条边有两个端点，在求和时恰好贡献 2。</p>
 </div>
+
+<div class="thm box">
+  <span class="box-title">🎯 严格证明：双重计数（double counting）</span>
+  <p>不要把它当成一句口号。真正的证明是：把所有<b>「顶点—边」关联对</b> \((v,e)\)（意思是「边 \(e\) 与顶点 \(v\) 关联」）构成的集合，用<b>两种方法</b>数一遍。</p>
+  <ol>
+    <li><b>按顶点数</b>：顶点 \(v\) 恰好与 \(\deg(v)\) 条边关联，所以整个集合的大小是 \(\sum_{v\in V}\deg(v)\)；</li>
+    <li><b>按边数</b>：每条边 \(e=uv\) 恰好与 2 个顶点关联（就贡献 2 个关联对），所以整个集合的大小是 \(2|E|\)。</li>
+  </ol>
+  <p>同一个集合、两种数法，答案必须相同，于是 \(2|E|=\sum_{v}\deg(v)\)。□</p>
+  <p>这个套路叫<b>双重计数（double counting / counting in two ways）</b>，是离散数学最锋利的一把刀：<b>要证 \(A=B\)，就把 \(A\)、\(B\) 都解释成「同一个集合的元素个数」</b>。LN11 的组合证明会反复用它。</p>
+</div>
+<div class="figure">
+  <svg viewBox="0 0 560 270" width="560" role="img" aria-label="握手引理的双重计数示意">
+    <g style="stroke:#2563eb; stroke-width:1.5; fill-opacity:0.9;">
+      <line x1="150" y1="55" x2="360" y2="40"/>
+      <line x1="150" y1="55" x2="360" y2="160"/>
+      <line x1="150" y1="55" x2="360" y2="200"/>
+    </g>
+    <g style="stroke:#16a34a; stroke-width:1.5;">
+      <line x1="150" y1="105" x2="360" y2="40"/>
+      <line x1="150" y1="105" x2="360" y2="80"/>
+    </g>
+    <g style="stroke:#d97706; stroke-width:1.5;">
+      <line x1="150" y1="155" x2="360" y2="80"/>
+      <line x1="150" y1="155" x2="360" y2="120"/>
+      <line x1="150" y1="155" x2="360" y2="200"/>
+    </g>
+    <g style="stroke:#7c3aed; stroke-width:1.5;">
+      <line x1="150" y1="205" x2="360" y2="120"/>
+      <line x1="150" y1="205" x2="360" y2="160"/>
+    </g>
+    <g style="fill: var(--sv-pos)">
+      <circle cx="140" cy="55" r="7"/><circle cx="140" cy="105" r="7"/>
+      <circle cx="140" cy="155" r="7"/><circle cx="140" cy="205" r="7"/>
+    </g>
+    <g style="fill: var(--sv-neg)">
+      <circle cx="370" cy="40" r="7"/><circle cx="370" cy="80" r="7"/><circle cx="370" cy="120" r="7"/>
+      <circle cx="370" cy="160" r="7"/><circle cx="370" cy="200" r="7"/>
+    </g>
+    <text x="140" y="36" class="svg-muted" text-anchor="middle">v₁ (deg 3)</text>
+    <text x="140" y="86" class="svg-muted" text-anchor="middle">v₂ (deg 2)</text>
+    <text x="140" y="136" class="svg-muted" text-anchor="middle">v₃ (deg 3)</text>
+    <text x="140" y="236" class="svg-muted" text-anchor="middle">v₄ (deg 2)</text>
+    <text x="392" y="44" class="svg-muted">e₁</text>
+    <text x="392" y="84" class="svg-muted">e₂</text>
+    <text x="392" y="124" class="svg-muted">e₃</text>
+    <text x="392" y="164" class="svg-muted">e₄</text>
+    <text x="392" y="204" class="svg-muted">e₅</text>
+    <text x="255" y="252" class="svg-muted" text-anchor="middle">左边数：3+2+3+2 = 10　　右边数：5 条边 × 2 = 10</text>
+  </svg>
+  <div class="figcap">图：把每个关联对画成一条细虚线。左边每个顶点发出 \(\deg(v)\) 条线，右边每条边恰好收到 2 条线——所以 \(\sum_v\deg(v)=2|E|\)。</div>
+</div>
+
 <div class="thm box">
   <span class="box-title">🎯 两个推论</span>
   <ol>
@@ -2979,6 +3125,62 @@ window.MathJax = {
   <p class="formula">\(uv\in E_1 \iff f(u)f(v)\in E_2\)</p>
   <p>即：原图有边 ⟺ 映射后的顶点之间也有边（<b>边和非边都被保持</b>，不只是边）。</p>
 </div>
+
+<div class="figure">
+  <svg viewBox="0 0 620 240" width="620" role="img" aria-label="图同构就是改名字">
+    <defs>
+      <marker id="g7arr" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto">
+        <path d="M0,0 L7,3 L0,6 Z" style="fill: var(--sv-hl)"/>
+      </marker>
+    </defs>
+    <g style="stroke: var(--text); stroke-width:1.5; fill:none;">
+      <line x1="70" y1="55" x2="70" y2="160"/>
+      <line x1="70" y1="160" x2="185" y2="160"/>
+      <line x1="185" y1="160" x2="185" y2="55"/>
+      <line x1="185" y1="55" x2="70" y2="55"/>
+      <line x1="70" y1="55" x2="185" y2="160"/>
+    </g>
+    <g style="fill: var(--sv-pos)">
+      <circle cx="70" cy="55" r="6"/><circle cx="70" cy="160" r="6"/>
+      <circle cx="185" cy="160" r="6"/><circle cx="185" cy="55" r="6"/>
+    </g>
+    <text x="56" y="48" class="svg-muted">a</text>
+    <text x="56" y="180" class="svg-muted">b</text>
+    <text x="192" y="180" class="svg-muted">c</text>
+    <text x="192" y="48" class="svg-muted">d</text>
+    <text x="128" y="212" class="svg-muted" text-anchor="middle">G₁</text>
+
+    <g style="stroke: var(--text); stroke-width:1.5; fill:none;">
+      <line x1="390" y1="55" x2="390" y2="160"/>
+      <line x1="390" y1="160" x2="505" y2="160"/>
+      <line x1="505" y1="160" x2="505" y2="55"/>
+      <line x1="505" y1="55" x2="390" y2="55"/>
+      <line x1="390" y1="55" x2="505" y2="160"/>
+    </g>
+    <g style="fill: var(--sv-pos)">
+      <circle cx="390" cy="55" r="6"/><circle cx="390" cy="160" r="6"/>
+      <circle cx="505" cy="160" r="6"/><circle cx="505" cy="55" r="6"/>
+    </g>
+    <text x="376" y="48" class="svg-muted">1</text>
+    <text x="376" y="180" class="svg-muted">4</text>
+    <text x="512" y="180" class="svg-muted">3</text>
+    <text x="512" y="48" class="svg-muted">2</text>
+    <text x="448" y="212" class="svg-muted" text-anchor="middle">G₂</text>
+
+    <g style="stroke: var(--sv-hl); stroke-width:1.3; fill:none; stroke-dasharray:5 4;">
+      <line x1="84" y1="50" x2="376" y2="50" marker-end="url(#g7arr)"/>
+      <line x1="84" y1="164" x2="376" y2="164" marker-end="url(#g7arr)"/>
+      <line x1="196" y1="164" x2="498" y2="164" marker-end="url(#g7arr)"/>
+      <line x1="196" y1="50" x2="498" y2="50" marker-end="url(#g7arr)"/>
+    </g>
+    <text x="230" y="42" class="svg-muted" text-anchor="middle">a ↦ 1</text>
+    <text x="230" y="156" class="svg-muted" text-anchor="middle">b ↦ 4</text>
+    <text x="350" y="156" class="svg-muted" text-anchor="middle">c ↦ 3</text>
+    <text x="350" y="42" class="svg-muted" text-anchor="middle">d ↦ 2</text>
+  </svg>
+  <div class="figcap">图：同构 \(f\)：\(a\mapsto1,\ b\mapsto4,\ c\mapsto3,\ d\mapsto2\)。检查 \(G_1\) 的每条边在 \(G_2\) 里都有对应边：\(ab\mapsto14\)、\(bc\mapsto43\)、\(cd\mapsto32\)、\(da\mapsto21\)、\(ac\mapsto13\)，全部成立——所以两个图<b>本质上是同一个图，只是顶点换了名字</b>。</div>
+</div>
+
 <div class="warn box">
   <span class="box-title">💡 图同构有什么用？</span>
   <p>图同构在实际中应用广泛：<b>指纹识别（fingerprint checking）</b>（把指纹的纹路细节抽象成图，判断两枚指纹是否同一人）、<b>分子结构比对（molecules testing）</b>（判断两个分子的原子连接方式是否相同）、电路图等价性验证等。核心都在判断「连接关系是否本质相同」。</p>
@@ -3024,6 +3226,45 @@ window.MathJax = {
   </ul>
   <p>所以「图连通 ⟺ 只有一个连通分量」。</p>
 </div>
+
+<div class="figure">
+  <svg viewBox="0 0 660 215" width="660" role="img" aria-label="三个连通分量">
+    <g style="fill:none; stroke: var(--sv-pos); stroke-width:1.4; stroke-dasharray:6 5;">
+      <rect x="18" y="30" width="180" height="130" rx="12"/>
+    </g>
+    <g style="stroke: var(--sv-pos); stroke-width:1.8;">
+      <line x1="70" y1="55" x2="50" y2="120"/><line x1="70" y1="55" x2="130" y2="90"/>
+      <line x1="50" y1="120" x2="130" y2="90"/><line x1="130" y1="90" x2="160" y2="135"/>
+      <line x1="70" y1="55" x2="160" y2="135"/>
+    </g>
+    <g style="fill: var(--sv-pos)">
+      <circle cx="70" cy="55" r="6"/><circle cx="50" cy="120" r="6"/>
+      <circle cx="130" cy="90" r="6"/><circle cx="160" cy="135" r="6"/>
+    </g>
+    <text x="108" y="188" class="svg-muted" text-anchor="middle">分量 1：4 个顶点</text>
+
+    <g style="fill:none; stroke: var(--sv-hl); stroke-width:1.4; stroke-dasharray:6 5;">
+      <rect x="245" y="30" width="160" height="130" rx="12"/>
+    </g>
+    <g style="stroke: var(--sv-hl); stroke-width:1.8;">
+      <line x1="285" y1="60" x2="325" y2="110"/><line x1="325" y1="110" x2="375" y2="75"/>
+    </g>
+    <g style="fill: var(--sv-hl)">
+      <circle cx="285" cy="60" r="6"/><circle cx="325" cy="110" r="6"/><circle cx="375" cy="75" r="6"/>
+    </g>
+    <text x="325" y="188" class="svg-muted" text-anchor="middle">分量 2：3 个顶点</text>
+
+    <g style="fill:none; stroke: var(--sv-neg); stroke-width:1.4; stroke-dasharray:6 5;">
+      <rect x="470" y="30" width="150" height="130" rx="12"/>
+    </g>
+    <g style="fill: var(--sv-neg)">
+      <circle cx="545" cy="95" r="7"/>
+    </g>
+    <text x="545" y="188" class="svg-muted" text-anchor="middle">分量 3：孤立顶点</text>
+  </svg>
+  <div class="figcap">图：这个图有 <b>3 个连通分量</b>。分量（connected component）是<b>极大</b>连通子图——再加任何别的顶点进去就不再连通。所以「图连通 ⟺ 连通分量只有一个」。</div>
+</div>
+
 
 <h3 id="ln8-11">8.11 环 <span class="zh">Simple Cycles</span></h3>
 <div class="def box">
@@ -3071,13 +3312,61 @@ window.MathJax = {
 <div class="thm box">
   <span class="box-title">🎯 刻画 1：用路径</span>
   <p><b>一个图是树 ⟺ 任意两顶点之间存在唯一的简单路径。</b></p>
-  <p>理由：连通 ⟺ 至少一条路径；无环 ⟺ 至多一条简单路径（若有两条不同简单路径，就会围成一个环）。</p>
+  <p><b>（⇒）树 ⟹ 唯一</b>：树连通，所以任意两点之间<b>至少</b>有一条路径；取其中最短的一条即为简单路径（否则绕着环走一圈可以更短）。所以「存在」。</p>
+  <p>再证「<b>至多</b>一条」。反设 \(u\ne v\) 之间有两条<b>不同</b>的简单路径 \(P_1,P_2\)。两条路径都从 \(u\) 出发，设它们<b>第一次分岔</b>的顶点为 \(x\)（即 \(x\) 之后两图走的边不同），<b>第一次重新会合</b>的顶点为 \(y\)。那么 \(P_1,P_2\) 中 \(x\to y\) 的两段路径除端点外不含公共顶点，合起来正好圈成一个<b>环</b>——与树无环矛盾。故路径唯一。</p>
+  <p><b>（⇐）唯一 ⟹ 树</b>：任意两点之间有唯一简单路径，当然就连通。若图有环 \(C\)，取 \(C\) 上两个不同顶点，沿 \(C\) 的两个方向各走一圈，得到两条<b>不同</b>的简单路径——矛盾。故无环，是树。□</p>
 </div>
+
+<div class="thm box">
+  <span class="box-title">🎯 引理：\(|V|\ge2\) 的有限树至少有 2 片叶</span>
+  <p><b>证明（最长路径法）</b>：取树中<b>最长</b>的一条简单路径 \(P=v_0v_1\cdots v_k\)。因为树有至少两个顶点且连通，这样一条路径至少含一条边，即 \(k\ge1\)。</p>
+  <p>断言 \(v_0\) 是叶。<b>首先</b> \(\deg(v_0)\ge1\)，因为 \(v_0v_1\) 已经是一条边。<b>其次</b>反设 \(\deg(v_0)\ge2\)，则 \(v_0\) 还有一个邻居 \(u\ne v_1\)，分两种情形：</p>
+  <ul>
+    <li>若 \(u\notin\{v_0,v_1,\dots,v_k\}\)，则 \(u\,v_0v_1\cdots v_k\) 是一条<b>更长</b>的简单路径，与 \(P\) 最长矛盾；</li>
+    <li>若 \(u=v_i\)（\(i\ge2\)），则 \(v_0v_1\cdots v_i\,v_0\) 圈成一个<b>环</b>，与树无环矛盾。</li>
+  </ul>
+  <p>两种情形都不可能，故 \(\deg(v_0)=1\)，\(v_0\) 是叶。把同样的论证用在路径另一端，得 \(v_k\) 也是叶。又 \(k\ge1\) 保证 \(v_0\ne v_k\)，所以这片树至少有两片叶。□</p>
+</div>
+<div class="figure">
+  <svg viewBox="0 0 470 250" width="470" role="img" aria-label="最长路径的两个端点必为叶">
+    <g style="stroke: var(--text); stroke-width:1.5; fill:none;">
+      <line x1="120" y1="110" x2="120" y2="50"/>
+      <line x1="190" y1="145" x2="190" y2="205"/>
+      <line x1="260" y1="105" x2="268" y2="45"/>
+    </g>
+    <g style="stroke: var(--sv-hl); stroke-width:3; fill:none;">
+      <line x1="60" y1="150" x2="120" y2="110"/>
+      <line x1="120" y1="110" x2="190" y2="145"/>
+      <line x1="190" y1="145" x2="260" y2="105"/>
+      <line x1="260" y1="105" x2="330" y2="140"/>
+    </g>
+    <g style="stroke: var(--sv-neg); stroke-width:1.5; stroke-dasharray:5 4; fill:none;">
+      <line x1="26" y1="92" x2="56" y2="144"/>
+    </g>
+    <g style="fill: var(--sv-pos)">
+      <circle cx="120" cy="110" r="6"/><circle cx="190" cy="145" r="6"/><circle cx="260" cy="105" r="6"/>
+      <circle cx="120" cy="50" r="6"/><circle cx="190" cy="205" r="6"/><circle cx="268" cy="45" r="6"/>
+    </g>
+    <g style="fill: var(--sv-hl)">
+      <circle cx="60" cy="150" r="7"/><circle cx="330" cy="140" r="7"/>
+    </g>
+    <circle cx="20" cy="86" r="6" style="fill:none; stroke: var(--sv-neg); stroke-width:1.5; stroke-dasharray:4 3"/>
+    <text x="14" y="70" class="svg-muted">u</text>
+    <text x="48" y="172" class="svg-muted">v₀</text>
+    <text x="118" y="100" class="svg-muted">v₁</text>
+    <text x="192" y="166" class="svg-muted">v₂</text>
+    <text x="256" y="92" class="svg-muted">v₃</text>
+    <text x="334" y="162" class="svg-muted">v₄</text>
+    <text x="235" y="238" class="svg-muted" text-anchor="middle">绿色 = 最长路径 P；若 v₀ 还连着 u（红虚线），则 u v₀ v₁…v₄ 更长</text>
+  </svg>
+  <div class="figcap">图：最长路径的两个端点 \(v_0,v_4\) 必须是叶。否则端点还能往里走一步（路径变长），或者连到路径内部的顶点（形成环），两者都与「\(P\) 最长且图无环」矛盾。</div>
+</div>
+
 <div class="thm box">
   <span class="box-title">🎯 刻画 2：用边数</span>
   <p><b>一个图是树 ⟺ 它连通且有 \(n-1\) 条边</b>（\(n\) 为顶点数）。</p>
-  <p><b>证明（⇒，对顶点数 \(n\) 归纳）</b>：<b>基础 \(n=1\)</b>：单点树有 \(0=1-1\) 条边，成立。<b>归纳步</b>：树必有叶（否则每个顶点度 ≥2，沿「未访问顶点」一直走，有限顶点必回访形成环，矛盾）。取一个叶 \(v\)，删掉它得到 \(T-v\)：仍连通、仍无环，是 \(n-1\) 个顶点的树。由归纳假设 \(T-v\) 有 \((n-1)-1=n-2\) 条边，故 \(T\) 有 \(n-1\) 条边。✓</p>
-  <p><b>证明（⇐）</b>：连通且有 \(n-1\) 条边 ⇒ 无环。若存在环，则反复删去环上的边直到无环，得到一个树（仍有 \(n\) 个顶点），它有 \(n-1\) 条边——说明原图其实没有删掉任何边，即原图本就无环，是树。✓</p>
+  <p><b>证明（⇒，对顶点数 \(n\) 归纳）</b>：<b>基础 \(n=1\)</b>：单点树有 \(0=1-1\) 条边，成立。<b>归纳步</b>：由上面刚证的引理，树有叶 \(v\)。删掉 \(v\) 与它唯一的一条边，得 \(T-v\)：去掉叶不会断开其余部分，所以 \(T-v\) 仍连通；更不会凭空生出环，所以仍无环——它是 \(n-1\) 个顶点的树。由归纳假设 \(T-v\) 有 \((n-1)-1=n-2\) 条边，再加回 \(v\) 的那一条，\(T\) 共有 \(n-1\) 条边。✓</p>
+  <p><b>证明（⇐，反证）</b>：设 \(G\) 连通且有 \(n-1\) 条边，反设 \(G\) 有环。反复删去环上的边，直到图中无环为止，得到连通无环的生成树 \(T'\)。由刚证的 ⇒ 方向，\(n\) 个顶点的树<b>恰好</b>有 \(n-1\) 条边；而 \(T'\) 的边全部是从 \(G\) 那 \(n-1\) 条边里挑出来的，既然也得凑够 \(n-1\) 条，说明<b>一条边都没删掉</b>——原来 \(G\) 根本没有环，是树。✓</p>
 </div>
 
 <h3 id="ln8-15">8.15 欧拉环与欧拉路径 <span class="zh">Eulerian Cycle &amp; Path</span></h3>
@@ -3089,7 +3378,67 @@ window.MathJax = {
   <span class="box-title">🎯 欧拉路径定理</span>
   <p><b>一个连通图有欧拉路径 ⟺ 它有 0 个或 2 个奇度顶点。</b></p>
 </div>
-<p>证明分三步：</p>
+<p>证明分三步。</p>
+
+<div class="ex box">
+  <span class="box-title">✏️ 两个具体走法</span>
+  <p><b>欧拉路径</b>（两个奇度顶点，起点和终点各一个）：下图左，顶点度数 \(A=3,\ B=2,\ C=2,\ D=3\)。按 \(A\to B\to D\to A\to C\to D\) 走，五条边一条不漏、一条不重。</p>
+  <p><b>欧拉环</b>（全偶度）：下图右，\(A=2,\ B=4,\ C=4,\ D=2,\ E=2\)。按 \(E\to C\to B\to D\to C\to A\to B\to E\) 走，七条边恰好走一遍并回到 \(E\)。</p>
+</div>
+<div class="figure">
+  <svg viewBox="0 0 700 265" width="700" role="img" aria-label="欧拉路径与欧拉环的例子">
+    <g style="stroke: var(--text); stroke-width:1.7; fill:none;">
+      <line x1="95" y1="45" x2="45" y2="140"/>
+      <line x1="45" y1="140" x2="100" y2="205"/>
+      <line x1="100" y1="205" x2="95" y2="45"/>
+      <line x1="95" y1="45" x2="155" y2="140"/>
+      <line x1="155" y1="140" x2="100" y2="205"/>
+    </g>
+    <g style="fill: var(--sv-pos)">
+      <circle cx="95" cy="45" r="7"/><circle cx="45" cy="140" r="7"/>
+      <circle cx="155" cy="140" r="7"/><circle cx="100" cy="205" r="7"/>
+    </g>
+    <text x="95" y="32" class="svg-muted" text-anchor="middle">A</text>
+    <text x="30" y="146" class="svg-muted" text-anchor="middle">B</text>
+    <text x="170" y="146" class="svg-muted" text-anchor="middle">C</text>
+    <text x="100" y="228" class="svg-muted" text-anchor="middle">D</text>
+    <text x="60" y="82" class="svg-muted" style="fill: var(--sv-hl)">1</text>
+    <text x="58" y="182" class="svg-muted" style="fill: var(--sv-hl)">2</text>
+    <text x="110" y="122" class="svg-muted" style="fill: var(--sv-hl)">3</text>
+    <text x="137" y="82" class="svg-muted" style="fill: var(--sv-hl)">4</text>
+    <text x="140" y="182" class="svg-muted" style="fill: var(--sv-hl)">5</text>
+    <text x="100" y="255" class="svg-muted" text-anchor="middle">欧拉路径 A→B→D→A→C→D（A、D 为奇度顶点）</text>
+
+    <g style="stroke: var(--text); stroke-width:1.7; fill:none;">
+      <line x1="520" y1="165" x2="430" y2="205"/>
+      <line x1="430" y1="205" x2="610" y2="205"/>
+      <line x1="610" y1="205" x2="520" y2="115"/>
+      <line x1="520" y1="115" x2="430" y2="205"/>
+      <line x1="430" y1="205" x2="520" y2="40"/>
+      <line x1="520" y1="40" x2="610" y2="205"/>
+      <line x1="610" y1="205" x2="520" y2="165"/>
+    </g>
+    <g style="fill: var(--sv-pos)">
+      <circle cx="520" cy="40" r="7"/><circle cx="610" cy="205" r="7"/>
+      <circle cx="430" cy="205" r="7"/><circle cx="520" cy="115" r="7"/><circle cx="520" cy="165" r="7"/>
+    </g>
+    <text x="520" y="28" class="svg-muted" text-anchor="middle">A</text>
+    <text x="622" y="212" class="svg-muted">B</text>
+    <text x="416" y="212" class="svg-muted">C</text>
+    <text x="528" y="112" class="svg-muted">D</text>
+    <text x="528" y="182" class="svg-muted">E</text>
+    <text x="462" y="180" class="svg-muted" style="fill: var(--sv-hl)">1</text>
+    <text x="520" y="222" class="svg-muted" style="fill: var(--sv-hl)">2</text>
+    <text x="572" y="155" class="svg-muted" style="fill: var(--sv-hl)">3</text>
+    <text x="462" y="155" class="svg-muted" style="fill: var(--sv-hl)">4</text>
+    <text x="466" y="120" class="svg-muted" style="fill: var(--sv-hl)">5</text>
+    <text x="574" y="120" class="svg-muted" style="fill: var(--sv-hl)">6</text>
+    <text x="574" y="192" class="svg-muted" style="fill: var(--sv-hl)">7</text>
+    <text x="520" y="255" class="svg-muted" text-anchor="middle">欧拉环 E→C→B→D→C→A→B→E（全部顶点偶度）</text>
+  </svg>
+  <div class="figcap">图：边上的数字是「第几步走这条边」。左边这条路线把 5 条边全部走过一遍；右边把 7 条边全部走过一遍并回到出发点。</div>
+</div>
+
 <div class="thm box">
   <span class="box-title">🎯 预备引理 1（奇度顶点个数为偶）</span>
   <p>由握手引理，奇度顶点个数是偶数，所以不可能只有 <b>1 个</b>奇度顶点——故「0 或 2 个奇度顶点」涵盖了所有可能。</p>
@@ -3106,7 +3455,12 @@ window.MathJax = {
 </div>
 <div class="thm box">
   <span class="box-title">🎯 引理 4：两个奇度顶点 ⇒ 有欧拉路径</span>
-  <p>设 \(u,v\) 是两个奇度顶点。在 \(u,v\) 之间<b>补一条新边</b>（若它们原本已相邻，就补一条<b>平行的重边</b>，暂时把图看作多重图），则 \(u,v\) 的度各 \(+1\) 变偶、其余顶点不变，全图变偶度。由欧拉环定理（对多重图同样成立）存在一个欧拉环；从环中<b>去掉这条补边</b>，剩下的就是一个「遍历每条边恰好一次、从 \(u\) 到 \(v\)」的欧拉路径。✓</p>
+  <p>设 \(u,v\) 是仅有的两个奇度顶点。分两种情形：</p>
+  <ul>
+    <li><b>情形 A：\(u,v\) 之间没有边。</b>补一条新边 \(uv\)：\(u,v\) 的度各 \(+1\) 变成偶数，其余顶点不变，全图变偶度，且仍连通。由欧拉环定理存在欧拉环；从环中<b>去掉这条补边</b>，剩下的正是「从 \(u\) 到 \(v\)、遍历每条边恰好一次」的欧拉路径。✓</li>
+    <li><b>情形 B：\(u,v\) 之间已有边 \(uv\)。</b>把 \(uv\) <b>删掉</b>：\(u,v\) 的度各 \(-1\) 变成偶数，全图变偶度。还需确认删边后仍连通——这一步不能想当然：若 \(uv\) 是<b>桥</b>，删掉它就把图分成两块，设 \(u\) 所在那块为 \(A\)，则 \(A\) 内除 \(u\) 外全是偶度顶点，而 \(\sum_{x\in A}\deg_A(x)\) 必须是偶数，与「\(A\) 中恰有 1 个奇度顶点 \(u\)」矛盾。所以 \(uv\) <b>不是桥</b>，删掉后仍连通。于是由欧拉环定理，\(G-uv\) 有欧拉环，把 \(uv\) 接回去就得到从 \(u\) 到 \(v\) 的欧拉路径。✓</li>
+  </ul>
+  <p>换个说法更省事：若已有 \(uv\)，就再补一条<b>平行边</b>把它变成多重图（度仍为偶），走完欧拉环后把这条平行边删掉即可。两种写法本质相同。</p>
 </div>
 <div class="warn box">
   <span class="box-title">💡 注意</span>
@@ -3218,6 +3572,34 @@ window.MathJax = {
     <li>\(w\) 偏好 \(v\) 甚于 \(v'\)。</li>
   </ol>
 </div>
+
+<div class="figure">
+  <svg viewBox="0 0 520 250" width="520" role="img" aria-label="不稳定对示意">
+    <g style="stroke: var(--text); stroke-width:2; fill:none;">
+      <line x1="110" y1="50" x2="370" y2="50"/>
+      <line x1="110" y1="180" x2="370" y2="180"/>
+    </g>
+    <g style="stroke: var(--sv-neg); stroke-width:2.4; fill:none; stroke-dasharray:8 6;">
+      <line x1="110" y1="50" x2="370" y2="180"/>
+    </g>
+    <g style="fill: var(--sv-pos)">
+      <circle cx="100" cy="50" r="9"/><circle cx="100" cy="180" r="9"/>
+    </g>
+    <g style="fill: var(--sv-neg)">
+      <circle cx="380" cy="50" r="9"/><circle cx="380" cy="180" r="9"/>
+    </g>
+    <text x="100" y="30" class="svg-muted" text-anchor="middle">男孩 4</text>
+    <text x="100" y="208" class="svg-muted" text-anchor="middle">男孩 1</text>
+    <text x="380" y="30" class="svg-muted" text-anchor="middle">女孩 B</text>
+    <text x="380" y="208" class="svg-muted" text-anchor="middle">女孩 C</text>
+    <text x="232" y="152" class="svg-muted" text-anchor="middle" style="fill: var(--sv-neg)">4 与 C 互相更想要对方</text>
+    <text x="62" y="50" class="svg-muted" text-anchor="end">A C D B E</text>
+    <text x="418" y="120" class="svg-muted">4 3 5 1 2</text>
+    <text x="240" y="238" class="svg-muted" text-anchor="middle">实线 = 当前匹配；红虚线 = 会拆散现有配对的不稳定对</text>
+  </svg>
+  <div class="figcap">图：匹配 \(M=\{(4,B),(1,C)\}\)。4 的偏好是 \(A\succ C\succ D\succ B\succ E\)，C 排在 B 前面；C 的偏好是 \(4\succ3\succ5\succ1\succ2\)，4 排在 1 前面。于是 \((4,C)\) 双方都想跳槽——这就是<b>不稳定对</b>。</div>
+</div>
+
 <div class="def box">
   <span class="box-title">📌 稳定匹配（stable matching）</span>
   <p>一个匹配若<b>没有不稳定对、且人人已婚</b>，就称它是稳定匹配。</p>
@@ -3234,6 +3616,30 @@ window.MathJax = {
     <li>要求找一个稳定匹配（人人配对且无不稳定对）。</li>
   </ul>
 </div>
+
+<div class="figure">
+  <svg viewBox="0 0 470 235" width="470" role="img" aria-label="稳定室友问题的三角反例">
+    <g style="stroke: var(--text); stroke-width:1.8; fill:none;">
+      <line x1="120" y1="55" x2="70" y2="165"/>
+      <line x1="70" y1="165" x2="190" y2="165"/>
+      <line x1="190" y1="165" x2="120" y2="55"/>
+    </g>
+    <g style="fill: var(--sv-pos)">
+      <circle cx="120" cy="55" r="8"/><circle cx="70" cy="165" r="8"/><circle cx="190" cy="165" r="8"/>
+    </g>
+    <circle cx="310" cy="110" r="8" style="fill: none; stroke: var(--muted); stroke-width:1.6; stroke-dasharray:4 4"/>
+    <text x="120" y="38" class="svg-muted" text-anchor="middle">a</text>
+    <text x="56" y="180" class="svg-muted" text-anchor="middle">b</text>
+    <text x="204" y="180" class="svg-muted" text-anchor="middle">c</text>
+    <text x="310" y="136" class="svg-muted" text-anchor="middle">d（谁也不喜欢）</text>
+    <text x="134" y="105" class="svg-muted">b ≻ c</text>
+    <text x="46" y="138" class="svg-muted">c ≻ a</text>
+    <text x="168" y="140" class="svg-muted">a ≻ b</text>
+    <text x="120" y="205" class="svg-muted" text-anchor="middle">a 最想配 b，b 最想配 c，c 最想配 a —— 一个「偏好环」</text>
+  </svg>
+  <div class="figcap">图：三个人首尾相咬成环（\(a\succ b\succ c\succ a\)），第四人 d 无人问津。无论怎么配，环上总有一对人互相更想要对方，所以三种配对全不稳定。</div>
+</div>
+
 <p>什么时候会找不到？课件给出<b>三角关系（triangle relationship）</b>反例：a 偏好 b 甚于 c，b 偏好 c 甚于 a，c 偏好 a 甚于 b，而 d 谁也不喜欢。检查所有可能的配对：</p>
 <ul>
   <li>\(\{(a,b),(c,d)\}\)：b 更想要 c、c 更想要 b → \((b,c)\) 是不稳定对；</li>
@@ -3262,6 +3668,79 @@ window.MathJax = {
   </ol>
 </div>
 <p>要点：女孩可以「暂订」一个男孩，后来遇到更喜欢的就换成新的、退回旧的；被退回的男孩划掉该女孩，下次求婚对象顺延。男孩的求婚对象只会一路「变差」，女孩的暂订对象只会一路「变好」——这个单调性正是证明的关键。</p>
+
+<div class="ex box">
+  <span class="box-title">✏️ 把 5×5 的例子完整跑一遍（考试最容易考的手算）</span>
+  <p>用 9.2 的偏好表，记「1→C」为男孩 1 向女孩 C 求婚。每天早晨，<b>手上没有订约</b>的男孩同时向自己列表里下一个女孩求婚。</p>
+  <table class="truth">
+    <tr><th>轮次</th><th>早晨：谁向谁求婚</th><th>下午：各女孩留下谁</th><th>晚上：谁划掉了谁</th></tr>
+    <tr>
+      <td>第 1 天</td>
+      <td>1→C，2→A，3→D，4→A，5→A</td>
+      <td>A 收到 {2,4,5}，按 A 的偏好 3≻5≻2≻1≻4，留 <b>5</b>；C 收到 {1}，留 <b>1</b>；D 收到 {3}，留 <b>3</b></td>
+      <td>2 划掉 A；4 划掉 A</td>
+    </tr>
+    <tr>
+      <td>第 2 天</td>
+      <td>2→B，4→C（1、3、5 已订约，不再行动）</td>
+      <td>C 收到 {1,4}，按 4≻3≻5≻1≻2 留 <b>4</b>（1 被退回）；B 收到 {2}，留 <b>2</b></td>
+      <td>1 划掉 C</td>
+    </tr>
+    <tr>
+      <td>第 3 天</td>
+      <td>1→B</td>
+      <td>B 收到 {1,2}，按 5≻2≻1≻4≻3 留 <b>2</b></td>
+      <td>1 划掉 B</td>
+    </tr>
+    <tr>
+      <td>第 4 天</td>
+      <td>1→E</td>
+      <td>E 收到 {1}，留 <b>1</b></td>
+      <td>无人被拒 → 程序终止</td>
+    </tr>
+  </table>
+  <p>最终匹配：<b>1–E，2–B，3–D，4–C，5–A</b>。可以逐对检查：没有任何一对会互相跳槽。注意男孩 1 一路被 C、B 拒绝，最后落到自己列表的<b>第 3 志愿</b> E；而女孩 B 只收到过 2 和 1，最终拿到 <b>2</b>（B 的第 2 志愿，比 1 好得多）。</p>
+</div>
+<div class="figure">
+  <svg viewBox="0 0 520 320" width="520" role="img" aria-label="Gale-Shapley 最终匹配与被拒求婚">
+    <g style="stroke: var(--border); stroke-width:1.4; fill:none; stroke-dasharray:5 5;">
+      <line x1="90" y1="45" x2="400" y2="140"/>
+      <line x1="90" y1="45" x2="400" y2="90"/>
+      <line x1="90" y1="90" x2="400" y2="40"/>
+      <line x1="90" y1="190" x2="400" y2="40"/>
+    </g>
+    <g style="stroke: var(--sv-hl); stroke-width:2.6; fill:none;">
+      <line x1="90" y1="40" x2="400" y2="240"/>
+      <line x1="90" y1="90" x2="400" y2="90"/>
+      <line x1="90" y1="140" x2="400" y2="190"/>
+      <line x1="90" y1="190" x2="400" y2="140"/>
+      <line x1="90" y1="240" x2="400" y2="40"/>
+    </g>
+    <g style="fill: var(--sv-pos)">
+      <circle cx="80" cy="40" r="9"/><circle cx="80" cy="90" r="9"/><circle cx="80" cy="140" r="9"/>
+      <circle cx="80" cy="190" r="9"/><circle cx="80" cy="240" r="9"/>
+    </g>
+    <g style="fill: var(--sv-neg)">
+      <circle cx="410" cy="40" r="9"/><circle cx="410" cy="90" r="9"/><circle cx="410" cy="140" r="9"/>
+      <circle cx="410" cy="190" r="9"/><circle cx="410" cy="240" r="9"/>
+    </g>
+    <text x="80" y="26" class="svg-muted" text-anchor="middle">1</text>
+    <text x="80" y="76" class="svg-muted" text-anchor="middle">2</text>
+    <text x="80" y="126" class="svg-muted" text-anchor="middle">3</text>
+    <text x="80" y="176" class="svg-muted" text-anchor="middle">4</text>
+    <text x="80" y="266" class="svg-muted" text-anchor="middle">5</text>
+    <text x="410" y="26" class="svg-muted" text-anchor="middle">A</text>
+    <text x="410" y="76" class="svg-muted" text-anchor="middle">B</text>
+    <text x="410" y="126" class="svg-muted" text-anchor="middle">C</text>
+    <text x="410" y="176" class="svg-muted" text-anchor="middle">D</text>
+    <text x="410" y="266" class="svg-muted" text-anchor="middle">E</text>
+    <text x="30" y="140" class="svg-muted" text-anchor="middle" transform="rotate(-90 30 140)">男孩（求婚方）</text>
+    <text x="470" y="140" class="svg-muted" text-anchor="middle" transform="rotate(90 470 140)">女孩（保留方）</text>
+    <text x="240" y="300" class="svg-muted" text-anchor="middle">绿实线 = 最终匹配；灰虚线 = 被拒绝过的求婚</text>
+  </svg>
+  <div class="figcap">图：最终配对 1–E、2–B、3–D、4–C、5–A。灰虚线是被拒的求婚：2→A、4→A、1→C、1→B。男孩的求婚对象一路上只会变差，女孩的订约对象一路上只会变好。</div>
+</div>
+
 
 <h3 id="ln9-5">9.5 Gale–Shapley 定理的三步证明 <span class="zh">Proof of the GS Theorem</span></h3>
 <p>要证明程序总是得到一个稳定匹配，需要验证三件事。</p>
@@ -3360,6 +3839,36 @@ window.MathJax = {
   <p>\(|S|\) 是 S 的顶点数，\(|N(S)|\) 是 S 的邻居数。</p>
 </div>
 <p>一个<b>必要条件</b>立刻浮现：若某一边的某个子集 S 满足 \(|N(S)| &lt; |S|\)，那么 S 里这些人总共只有不到 \(|S|\) 个可选对象，<b>不可能全配出去</b>。所以要有完美匹配，必须对<b>任一边的任一子集 S</b> 都有 \(|N(S)| \ge |S|\)。</p>
+
+<div class="figure">
+  <svg viewBox="0 0 520 285" width="520" role="img" aria-label="Hall 条件的反例">
+    <rect x="30" y="30" width="150" height="215" rx="10" style="fill:none; stroke: var(--sv-neg); stroke-width:1.5; stroke-dasharray:6 5"/>
+    <rect x="330" y="78" width="150" height="120" rx="10" style="fill:none; stroke: var(--sv-neg); stroke-width:1.5; stroke-dasharray:6 5"/>
+    <g style="stroke: var(--text); stroke-width:1.5;">
+      <line x1="115" y1="60" x2="352" y2="100"/>
+      <line x1="115" y1="60" x2="352" y2="175"/>
+      <line x1="115" y1="138" x2="352" y2="100"/>
+      <line x1="115" y1="138" x2="352" y2="175"/>
+      <line x1="115" y1="215" x2="352" y2="100"/>
+      <line x1="115" y1="215" x2="352" y2="175"/>
+    </g>
+    <g style="fill: var(--sv-pos)">
+      <circle cx="115" cy="60" r="8"/><circle cx="115" cy="138" r="8"/><circle cx="115" cy="215" r="8"/>
+    </g>
+    <g style="fill: var(--sv-neg)">
+      <circle cx="352" cy="100" r="8"/><circle cx="352" cy="175" r="8"/>
+    </g>
+    <text x="92" y="64" class="svg-muted" text-anchor="end">s₁</text>
+    <text x="92" y="142" class="svg-muted" text-anchor="end">s₂</text>
+    <text x="92" y="219" class="svg-muted" text-anchor="end">s₃</text>
+    <text x="370" y="104" class="svg-muted">t₁</text>
+    <text x="370" y="179" class="svg-muted">t₂</text>
+    <text x="105" y="268" class="svg-muted" text-anchor="middle">|S| = 3</text>
+    <text x="405" y="232" class="svg-muted" text-anchor="middle">|N(S)| = 2 &lt; 3</text>
+  </svg>
+  <div class="figcap">图：\(S=\{s_1,s_2,s_3\}\) 里三个人只会做 \(t_1,t_2\) 两份工作。三个人的选择总共只有两个去处，无论怎么分配，必有一人没工作——所以不存在完美匹配。这就是 Hall 条件被违反的样子。</div>
+</div>
+
 <div class="thm box">
   <span class="box-title">🎯 Hall 定理（Hall, 1935）</span>
   <p>二分图 \(G=(V,W;E)\) 有完美匹配 <b>当且仅当</b>对 V 的每个子集 S 都有 \(|N(S)| \ge |S|\)，<b>且</b>对 W 的每个子集 S 也都有 \(|N(S)| \ge |S|\)。</p>
@@ -3400,6 +3909,35 @@ window.MathJax = {
     <li>矛盾。故 \(|N(S)|\ge|S|\) 恒成立，Hall 定理给出完美匹配。</li>
   </ol>
 </div>
+
+<div class="figure">
+  <svg viewBox="0 0 470 250" width="470" role="img" aria-label="k-正则二分图">
+    <g style="stroke: var(--text); stroke-width:1.6; fill:none;">
+      <line x1="105" y1="60" x2="300" y2="60"/>
+      <line x1="105" y1="60" x2="300" y2="125"/>
+      <line x1="105" y1="125" x2="300" y2="125"/>
+      <line x1="105" y1="125" x2="300" y2="190"/>
+      <line x1="105" y1="190" x2="300" y2="190"/>
+      <line x1="105" y1="190" x2="300" y2="60"/>
+    </g>
+    <g style="fill: var(--sv-pos)">
+      <circle cx="105" cy="60" r="8"/><circle cx="105" cy="125" r="8"/><circle cx="105" cy="190" r="8"/>
+    </g>
+    <g style="fill: var(--sv-neg)">
+      <circle cx="300" cy="60" r="8"/><circle cx="300" cy="125" r="8"/><circle cx="300" cy="190" r="8"/>
+    </g>
+    <text x="88" y="64" class="svg-muted" text-anchor="end">L₁</text>
+    <text x="88" y="129" class="svg-muted" text-anchor="end">L₂</text>
+    <text x="88" y="194" class="svg-muted" text-anchor="end">L₃</text>
+    <text x="318" y="64" class="svg-muted">R₁</text>
+    <text x="318" y="129" class="svg-muted">R₂</text>
+    <text x="318" y="194" class="svg-muted">R₃</text>
+    <text x="205" y="228" class="svg-muted" text-anchor="middle">每个顶点度数都是 k = 2</text>
+    <text x="205" y="245" class="svg-muted" text-anchor="middle">取 S = {L₁,L₂}：2|S| = 4 条边全落进 N(S)，故 2|N(S)| ≥ 4</text>
+  </svg>
+  <div class="figcap">图：2-正则二分图。从 \(S\) 出发的 \(k|S|\) 条边只能落在 \(N(S)\) 里，而 \(N(S)\) 最多能"接住" \(k|N(S)|\) 条边，所以 \(k|S|\le k|N(S)|\)，两边约掉 \(k\) 就是 Hall 条件。</div>
+</div>
+
 <div class="warn box">
   <span class="box-title">⚠️ 选学：与最大流的关系</span>
   <p>二分匹配的一个重要应用是<b>最大流问题（maximum flow）</b>：源点到汇点、每条边容量 1 单位时，一个最大流正对应「申请者—工作」间的二分匹配。这是把匹配问题归约到网络流的经典桥梁（本课仅作介绍）。</p>
@@ -3486,6 +4024,74 @@ window.MathJax = {
   <li><b>\(\chi(G)=1\)</b>：当且仅当图中<b>没有边</b>（全是孤立顶点，涂一种颜色即可）。</li>
   <li><b>\(\chi(G)=2\)</b>：路径（path）、<b>偶环（even cycle）</b> \(C_{2k}\) 都是 2-可染色；<b>三角形（triangle）</b>、<b>奇环（odd cycle）</b> \(C_{2k+1}\) 需要 3 色。</li>
 </ul>
+
+<div class="figure">
+  <svg viewBox="0 0 720 210" width="720" role="img" aria-label="K4、C5、C4、树的染色示例">
+    <g style="stroke: var(--text); stroke-width:1.6; fill:none;">
+      <line x1="58" y1="52" x2="118" y2="52"/><line x1="118" y1="52" x2="118" y2="118"/>
+      <line x1="118" y1="118" x2="58" y2="118"/><line x1="58" y1="118" x2="58" y2="52"/>
+      <line x1="58" y1="52" x2="118" y2="118"/><line x1="118" y1="52" x2="58" y2="118"/>
+    </g>
+    <g>
+      <circle cx="58" cy="52" r="13" style="fill:#2563eb"/><circle cx="118" cy="52" r="13" style="fill:#dc2626"/>
+      <circle cx="118" cy="118" r="13" style="fill:#16a34a"/><circle cx="58" cy="118" r="13" style="fill:#d97706"/>
+    </g>
+    <g style="fill:#fff; font-size:13px; text-anchor:middle; font-family:inherit; font-weight:600;">
+      <text x="58" y="57">1</text><text x="118" y="57">2</text><text x="118" y="123">3</text><text x="58" y="123">4</text>
+    </g>
+    <text x="88" y="160" class="svg-muted" text-anchor="middle">K₄：χ = 4</text>
+    <text x="88" y="178" class="svg-muted" text-anchor="middle">每个顶点两两相邻</text>
+
+    <g style="stroke: var(--text); stroke-width:1.6; fill:none;">
+      <line x1="245" y1="45" x2="291" y2="79"/><line x1="291" y1="79" x2="273" y2="134"/>
+      <line x1="273" y1="134" x2="217" y2="134"/><line x1="217" y1="134" x2="199" y2="79"/>
+      <line x1="199" y1="79" x2="245" y2="45"/>
+    </g>
+    <g>
+      <circle cx="245" cy="45" r="13" style="fill:#2563eb"/>
+      <circle cx="291" cy="79" r="13" style="fill:#dc2626"/>
+      <circle cx="273" cy="134" r="13" style="fill:#2563eb"/>
+      <circle cx="217" cy="134" r="13" style="fill:#dc2626"/>
+      <circle cx="199" cy="79" r="13" style="fill:#16a34a"/>
+    </g>
+    <g style="fill:#fff; font-size:13px; text-anchor:middle; font-family:inherit; font-weight:600;">
+      <text x="245" y="50">1</text><text x="291" y="84">2</text><text x="273" y="139">1</text>
+      <text x="217" y="139">2</text><text x="199" y="84">3</text>
+    </g>
+    <text x="245" y="160" class="svg-muted" text-anchor="middle">C₅：χ = 3</text>
+    <text x="245" y="178" class="svg-muted" text-anchor="middle">奇环，交替两色必撞车</text>
+
+    <g style="stroke: var(--text); stroke-width:1.6; fill:none;">
+      <line x1="372" y1="52" x2="432" y2="52"/><line x1="432" y1="52" x2="432" y2="118"/>
+      <line x1="432" y1="118" x2="372" y2="118"/><line x1="372" y1="118" x2="372" y2="52"/>
+    </g>
+    <g>
+      <circle cx="372" cy="52" r="13" style="fill:#2563eb"/><circle cx="432" cy="52" r="13" style="fill:#dc2626"/>
+      <circle cx="432" cy="118" r="13" style="fill:#2563eb"/><circle cx="372" cy="118" r="13" style="fill:#dc2626"/>
+    </g>
+    <g style="fill:#fff; font-size:13px; text-anchor:middle; font-family:inherit; font-weight:600;">
+      <text x="372" y="57">1</text><text x="432" y="57">2</text><text x="432" y="123">1</text><text x="372" y="123">2</text>
+    </g>
+    <text x="402" y="160" class="svg-muted" text-anchor="middle">C₄：χ = 2</text>
+    <text x="402" y="178" class="svg-muted" text-anchor="middle">偶环，两色交替即可</text>
+
+    <g style="stroke: var(--text); stroke-width:1.6; fill:none;">
+      <line x1="595" y1="40" x2="552" y2="95"/><line x1="595" y1="40" x2="642" y2="95"/>
+      <line x1="552" y1="95" x2="520" y2="145"/><line x1="552" y1="95" x2="584" y2="145"/>
+      <line x1="642" y1="95" x2="676" y2="145"/>
+    </g>
+    <g>
+      <circle cx="595" cy="40" r="13" style="fill:#2563eb"/>
+      <circle cx="552" cy="95" r="13" style="fill:#dc2626"/><circle cx="642" cy="95" r="13" style="fill:#dc2626"/>
+      <circle cx="520" cy="145" r="13" style="fill:#2563eb"/><circle cx="584" cy="145" r="13" style="fill:#2563eb"/>
+      <circle cx="676" cy="145" r="13" style="fill:#2563eb"/>
+    </g>
+    <text x="598" y="176" class="svg-muted" text-anchor="middle">树：χ = 2</text>
+    <text x="598" y="193" class="svg-muted" text-anchor="middle">按到根的奇偶性上色</text>
+  </svg>
+  <div class="figcap">图：四个典型例子。\(K_n\) 里人人相邻，只能一人一色，所以 \(\chi(K_n)=n\)；奇环 \(C_{2k+1}\) 两色交替走到最后一格会撞上起点，必须第 3 色；偶环和树都可以两色交替——树按「到根的路径长度奇偶」分两层即可。</div>
+</div>
+
 <div class="def box">
   <span class="box-title">📌 完全图（complete graph）</span>
   <p>若图中<b>任意两个不同顶点之间都有边</b>，则称它为完全图，n 个顶点的完全图记为 \(K_n\)。</p>
@@ -3526,6 +4132,39 @@ window.MathJax = {
     <li><b>（无奇环 ⟹ 二分图）</b>：像染树一样——任取一点涂红，其邻居全涂绿，绿点的邻居全涂红，重复直到全部染色。因为不存在三角形、5-环等奇环，不会出现「同色相邻」的冲突。两种颜色就是二分图的两部分。</li>
   </ul>
 </div>
+
+<div class="figure">
+  <svg viewBox="0 0 520 250" width="520" role="img" aria-label="奇环为什么需要三种颜色">
+    <g style="stroke: var(--text); stroke-width:1.6; fill:none;">
+      <line x1="150" y1="40" x2="240" y2="80"/>
+      <line x1="240" y1="80" x2="210" y2="180"/>
+      <line x1="210" y1="180" x2="90" y2="180"/>
+      <line x1="90" y1="180" x2="60" y2="80"/>
+    </g>
+    <g style="stroke: var(--sv-neg); stroke-width:2.4; fill:none; stroke-dasharray:7 5;">
+      <line x1="60" y1="80" x2="150" y2="40"/>
+    </g>
+    <g>
+      <circle cx="150" cy="40" r="15" style="fill:#2563eb"/>
+      <circle cx="240" cy="80" r="15" style="fill:#dc2626"/>
+      <circle cx="210" cy="180" r="15" style="fill:#2563eb"/>
+      <circle cx="90" cy="180" r="15" style="fill:#dc2626"/>
+    </g>
+    <circle cx="60" cy="80" r="15" style="fill:none; stroke: var(--sv-neg); stroke-width:2.2; stroke-dasharray:5 4"/>
+    <g style="fill:#fff; font-size:14px; text-anchor:middle; font-family:inherit; font-weight:600;">
+      <text x="150" y="45">1</text><text x="240" y="85">2</text><text x="210" y="185">1</text><text x="90" y="185">2</text>
+    </g>
+    <text x="60" y="85" class="svg-muted" text-anchor="middle" style="fill: var(--sv-neg); font-size:15px; font-weight:700">?</text>
+    <text x="345" y="60" class="svg-muted">走到第 5 个顶点时：</text>
+    <text x="345" y="82" class="svg-muted">它的两个邻居一个涂 1、一个涂 2，</text>
+    <text x="345" y="104" class="svg-muted">1 和 2 都被占用了，</text>
+    <text x="345" y="126" class="svg-muted">只能启用第 3 种颜色。</text>
+    <text x="345" y="156" class="svg-muted" style="fill: var(--sv-neg)">这就是「奇环 ⟹ 不可 2-染色」。</text>
+    <text x="150" y="228" class="svg-muted" text-anchor="middle">C₅：绕一圈要换 5 次色，第 5 次必然回到「冲突」</text>
+  </svg>
+  <div class="figcap">图：沿 \(C_5\) 一路交替涂 1、2、1、2，回到第 5 个顶点时它同时挨着「1」和「2」，两种颜色都不可用。偶数长度时不会出现这种「首尾同色邻居」的窘境，所以<b>二分图 ⟺ 无奇环 ⟺ 2-可染色</b>。</div>
+</div>
+
 <div class="warn box">
   <span class="box-title">⚠️ 综合推论</span>
   <p>一个图是 <b>2-可染色 ⟺ 无奇环</b>（习题）。三个等价说法：2-可染色、二分图、无奇环。</p>
@@ -3570,6 +4209,34 @@ window.MathJax = {
   <p class="formula">航班可用 k 个登机口安排 ⟺ 冲突图 k-可染色</p>
   <p>每种颜色 = 一个登机口；同一颜色的航班可共用同一登机口（不冲突）。</p>
 </div>
+
+<div class="figure">
+  <svg viewBox="0 0 700 285" width="700" role="img" aria-label="航班登机口的时间轴与冲突">
+    <g style="stroke: var(--border); stroke-width:1;">
+      <line x1="70" y1="30" x2="70" y2="240"/>
+    </g>
+    <g>
+      <rect x="126" y="32" width="112" height="15" rx="4" style="fill:#2563eb; fill-opacity:0.85"/>
+      <rect x="252" y="67" width="98" height="15" rx="4" style="fill:#2563eb; fill-opacity:0.85"/>
+      <rect x="378" y="102" width="112" height="15" rx="4" style="fill:#2563eb; fill-opacity:0.85"/>
+      <rect x="98" y="137" width="112" height="15" rx="4" style="fill:#dc2626; fill-opacity:0.85"/>
+      <rect x="294" y="172" width="140" height="15" rx="4" style="fill:#dc2626; fill-opacity:0.85"/>
+      <rect x="70" y="207" width="560" height="15" rx="4" style="fill:#16a34a; fill-opacity:0.85"/>
+    </g>
+    <g class="svg-muted" text-anchor="end" style="font-size:13px">
+      <text x="60" y="44">122</text><text x="60" y="79">145</text><text x="60" y="114">67</text>
+      <text x="60" y="149">257</text><text x="60" y="184">306</text><text x="60" y="219">99</text>
+    </g>
+    <g class="svg-muted" text-anchor="middle" style="font-size:11px">
+      <text x="70" y="258">0</text><text x="210" y="258">5</text><text x="350" y="258">10</text>
+      <text x="490" y="258">15</text><text x="630" y="258">20</text>
+    </g>
+    <line x1="70" y1="240" x2="660" y2="240" style="stroke: var(--border); stroke-width:1"/>
+    <text x="365" y="278" class="svg-muted" text-anchor="middle">颜色 = 登机口：蓝给 {122,145,67}，红给 {257,306}，绿给 {99} —— 3 个登机口就够</text>
+  </svg>
+  <div class="figcap">图：横轴是时间，每条横条是一个航班占用登机口的时段（示意）。同一颜色的横条互不重叠，所以可以共用同一个登机口。任何时刻最多有 3 个航班重叠（例如第 8–10 段：99、145、306），所以至少要 3 个登机口——恰好 3 个就够，这就是 \(\chi=\omega=3\)。</div>
+</div>
+
 <div class="ex box">
   <span class="box-title">✏️ 应用二：考试排期（Exam Scheduling）</span>
   <p>若一个学生同时选了两门课，这两门课考试就不能排在同一时间段。考试周期最短能有多短？</p>
@@ -3589,6 +4256,45 @@ window.MathJax = {
   <p>一个未染色顶点 v 至多有 d 个邻居，也就至多占了 d 种颜色；只要我们有 <b>d+1 种颜色</b>，总能选出一个没被邻居占用的颜色涂上去。</p>
   <p>换句话说：<b>按任意顶点顺序</b>逐个染色，最多用 d+1 种颜色就能涂完。</p>
 </div>
+
+<div class="thm box">
+  <span class="box-title">🎯 严格证明：对顶点数 \(n\) 归纳</span>
+  <p>命题 \(P(n)\)：任何 \(n\) 个顶点、最大度 \(\le k\) 的图都是 \((k+1)\)-可染色的。</p>
+  <ul>
+    <li><b>基础 \(n=1\)</b>：一个顶点、最大度 0，一种颜色就够（\(1\le k+1\)）。</li>
+    <li><b>归纳步</b>：设 \(P(n-1)\) 成立，考虑 \(n\) 个顶点的 \(G\)。任取一个顶点 \(v\)，删掉它得 \(G'=G-v\)：\(n-1\) 个顶点，最大度不会变大，仍 \(\le k\)。由归纳假设，\(G'\) 可用 \(k+1\) 种颜色染好。现在把 \(v\) 加回来：\(v\) 至多 \(k\) 个邻居，最多占用 \(k\) 种颜色，所以 \(k+1\) 种里至少还剩一种没被邻居用——给 \(v\) 涂上它。✓</li>
+  </ul>
+  <p>同一件事也可以说成「按任意顺序逐个贪心染色」，但写成归纳更清楚：<b>每次只往图上加一个顶点，它最多「挡住」\(k\) 种颜色，所以 \(k+1\) 色永远够</b>。</p>
+</div>
+<div class="figure">
+  <svg viewBox="0 0 500 230" width="500" role="img" aria-label="星图说明最大度上界很松">
+    <g style="stroke: var(--text); stroke-width:1.6; fill:none;">
+      <line x1="250" y1="110" x2="330" y2="110"/><line x1="250" y1="110" x2="290" y2="42"/>
+      <line x1="250" y1="110" x2="210" y2="42"/><line x1="250" y1="110" x2="170" y2="110"/>
+      <line x1="250" y1="110" x2="210" y2="178"/><line x1="250" y1="110" x2="290" y2="178"/>
+    </g>
+    <g>
+      <circle cx="250" cy="110" r="14" style="fill:#2563eb"/>
+      <circle cx="330" cy="110" r="12" style="fill:#dc2626"/><circle cx="290" cy="42" r="12" style="fill:#dc2626"/>
+      <circle cx="210" cy="42" r="12" style="fill:#dc2626"/><circle cx="170" cy="110" r="12" style="fill:#dc2626"/>
+      <circle cx="210" cy="178" r="12" style="fill:#dc2626"/><circle cx="290" cy="178" r="12" style="fill:#dc2626"/>
+    </g>
+    <text x="250" y="115" style="fill:#fff; font-size:13px; text-anchor:middle; font-family:inherit; font-weight:600">1</text>
+    <g style="fill:#fff; font-size:12px; text-anchor:middle; font-family:inherit; font-weight:600">
+      <text x="330" y="115">2</text><text x="290" y="47">2</text><text x="210" y="47">2</text>
+      <text x="170" y="115">2</text><text x="210" y="183">2</text><text x="290" y="183">2</text>
+    </g>
+    <text x="250" y="212" class="svg-muted" text-anchor="middle">Δ = 6，上界说 Δ+1 = 7 色；实际 χ = 2</text>
+  </svg>
+  <div class="figcap">图：<b>星图</b> \(K_{1,6}\)。中心度数为 6，上界 \(7\) 色；可实际只要中心一色、叶子全另一色，\(\chi=2\)。所以 \(\Delta+1\) 只是上界，远非必要。</div>
+</div>
+<div class="warn box">
+  <span class="box-title">💡 这个上界什么时候「紧」、什么时候「松」？</span>
+  <p><b>紧（取得到）</b>：奇环 \(C_{2m+1}\) 有 \(\Delta=2\)、\(\chi=3=\Delta+1\)；完全图 \(K_n\) 有 \(\Delta=n-1\)、\(\chi=n=\Delta+1\)。这两类图把上界顶满了。</p>
+  <p><b>松（差很远）</b>：树、星图、偶环都是 \(\Delta\) 可以很大而 \(\chi=2\)。原因是这些图「局部很挤、整体不挤」——最大度只约束了单个顶点附近的冲突，没约束全局。</p>
+  <p>这也是 10.8 要引入「好排序」和 10.9 要单独处理区间图的原因：<b>真正的染色数取决于「结构」，而不是单个顶点的最大度数</b>。</p>
+</div>
+
 <div class="warn box">
   <span class="box-title">⚠️ 这是充分条件，远非必要</span>
   <p>例如树的最大度可以很大，但树只需 2 色。所以这个上界很松。能否改进？关键在于找一个<b>好的染色顺序</b>。</p>
@@ -3633,6 +4339,27 @@ window.MathJax = {
     <li>这个完全子图大小 ≤ k（因为 \(\omega(G)=k\)），故 v 至多有 \(k-1\) 个邻居。□</li>
   </ol>
 </div>
+
+<div class="figure">
+  <svg viewBox="0 0 620 235" width="620" role="img" aria-label="区间图的低度顶点">
+    <line x1="210" y1="30" x2="210" y2="200" style="stroke: var(--sv-neg); stroke-width:1.6; stroke-dasharray:6 5"/>
+    <g>
+      <rect x="110" y="46" width="100" height="14" rx="4" style="fill:#2563eb; fill-opacity:0.85"/>
+      <rect x="85" y="76" width="200" height="14" rx="4" style="fill:#6b7280; fill-opacity:0.55"/>
+      <rect x="160" y="106" width="175" height="14" rx="4" style="fill:#6b7280; fill-opacity:0.55"/>
+      <rect x="200" y="136" width="210" height="14" rx="4" style="fill:#6b7280; fill-opacity:0.55"/>
+      <rect x="135" y="166" width="325" height="14" rx="4" style="fill:#6b7280; fill-opacity:0.55"/>
+    </g>
+    <g class="svg-muted" text-anchor="end" style="font-size:13px">
+      <text x="100" y="58">v</text><text x="75" y="88">a</text><text x="150" y="118">b</text>
+      <text x="190" y="148">c</text><text x="125" y="178">d</text>
+    </g>
+    <text x="216" y="26" class="svg-muted" style="fill: var(--sv-neg)">v 的右端点</text>
+    <text x="330" y="212" class="svg-muted" text-anchor="middle">a、b、c、d 全都盖住这条竖线 ⟹ 它们两两相交 ⟹ 构成一个团</text>
+  </svg>
+  <div class="figcap">图：取<b>右端点最靠左</b>的区间 \(v\)。任何与 \(v\) 相交的区间 \(u\) 都满足：左端点 \(\le v\) 的右端点（否则不相交），而右端点 \(\ge v\) 的右端点（因为 \(v\) 的右端点最靠左）——所以 \(u\) <b>整段盖住 \(v\) 的右端点</b>。所有邻居因此共享同一个点，必然两两相交，构成团；团的大小不超过 \(\omega(G)\)，于是 \(\deg(v)\le\omega(G)-1\)。</div>
+</div>
+
 <div class="thm box">
   <span class="box-title">🎯 区间图定理的证明</span>
   <ol>
@@ -3970,7 +4697,7 @@ window.MathJax = {
 <!-- ================================================= -->
 <section id="ln12">
 <h2>LN12 · 计数映射 <span class="zh">Counting by Mapping</span></h2>
-<p>本讲研究如何通过<b>定义映射（mapping）</b>来计数。核心是一个「偷懒」技巧：要数一个难数的集合 A，不直接数它，而是<B>找一个与 A 一一对应的、更好数的集合 B</b>，把 \(|A|\) 换成 \(|B|\)。这就是<b>双射法则（bijection rule）</b>；再推广一步就是<b>除法法则（division rule）</b>（k 对 1 映射）。最后用这套方法推出著名的<b>Catalan 数</b>。</p>
+<p>本讲研究如何通过<b>定义映射（mapping）</b>来计数。核心是一个「偷懒」技巧：要数一个难数的集合 A，不直接数它，而是<b>找一个与 A 一一对应的、更好数的集合 B</b>，把 \(|A|\) 换成 \(|B|\)。这就是<b>双射法则（bijection rule）</b>；再推广一步就是<b>除法法则（division rule）</b>（k 对 1 映射）。最后用这套方法推出著名的<b>Catalan 数</b>。</p>
 
 <h3 id="ln12-1">12.1 函数与三个集合 <span class="zh">Functions: Domain, Codomain, Range</span></h3>
 <div class="def box">
